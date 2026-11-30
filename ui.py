@@ -223,16 +223,17 @@ def answer_panel(label, score, text):
 # The mark is inlined rather than loaded as a file: one HTTP request fewer,
 # and it inherits the page's colours if they ever change.
 MARK = (
-    '<svg class="ic-mark" viewBox="11 6 42 46" role="img" aria-label="Groundwork">'
-    '<path d="M 30.00 15.00 a 6.00 6.00 0 1 0 -0.1 0.1 '
-    'C 22.80 27.90 18.60 33.00 14.70 36.00 L 16.80 39.00 '
-    'C 27.00 34.20 31.50 25.80 31.50 20.10 Z" fill="currentColor"/>'
-    '<path d="M 47.00 15.00 a 6.00 6.00 0 1 0 -0.1 0.1 '
-    'C 39.80 27.90 35.60 33.00 31.70 36.00 L 33.80 39.00 '
-    'C 44.00 34.20 48.50 25.80 48.50 20.10 Z" fill="currentColor"/>'
-    '<rect class="ic-rule" x="14" y="44" width="36" height="4.5" rx="2.25"/>'
+    # A surveyor's benchmark: the broad arrow points up at the datum line, the
+    # verified reference everything else is measured from. The line is green
+    # because green means verified everywhere else in this app, and the line is
+    # exactly what gets verified.
+    '<svg class="ic-mark" viewBox="0 0 64 64" role="img" aria-label="Groundwork">'
+    '<rect class="ic-rule" x="11" y="13" width="42" height="6" rx="1.5"/>'
+    '<path d="M32 24 L48 50 H16 Z" fill="none" stroke="currentColor" '
+    'stroke-width="5.5" stroke-linejoin="round"/>'
     "</svg>"
 )
+
 
 
 def wordmark(size="sm"):
