@@ -19,20 +19,37 @@ STRONG_LABEL = "Strong answer includes"
 WEAK_LABEL = "Weak answer sounds like"
 
 # **1. the question text**
-_HEAD = re.compile(r"\*\*\s*(\d+)\.\s*(.+?)\*\*", re.DOTALL)
+# Models emit the question header two ways: "**1. Question**" and
+# "**1.** Question". Both appeared in evaluation, and only matching the first
+# silently dropped every citation in a response.
+_HEAD = re.compile(r"^[ \t]*\*\*\s*(\d+)\.\s*(?:\*\*)?\s*(.*?)\s*\**\s*$",
+                   re.MULTILINE)
+
+# Markdown emphasis is markup, not wording. A model that writes
+# **"exact quote"** has still quoted exactly, so the markers come off before
+# the text is compared with the posting. normalize() in core is deliberately
+# left alone: it stays restricted to case, whitespace, quotes and dashes.
+_EMPH = re.compile(r"\*{1,3}|__")
+
+
+def _demphasis(text):
+    return _EMPH.sub("", text)
 
 
 def _field(block, label):
     """Pull '- Label: value' out of a question block."""
+    # The label itself is often bolded ("- **Grounded in:** ..."), so allow
+    # emphasis markers around both the label and the colon.
     m = re.search(
-        rf"^\s*[-*]?\s*{re.escape(label)}\s*:\s*(.+?)(?=\n\s*[-*]\s*\w|\n\s*\n|\Z)",
+        rf"^\s*[-*]?\s*\**\s*{re.escape(label)}\s*\**\s*:\s*\**\s*"
+        rf"(.+?)(?=\n\s*[-*]\s*\**\s*\w|\n\s*\n|\Z)",
         block, re.MULTILINE | re.DOTALL,
     )
     return re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
 
 
 def _strip_quotes(text):
-    return text.strip().strip('"“”').strip()
+    return _demphasis(text).strip().strip('"“”').strip()
 
 
 def parse_questions(markdown_text):
@@ -56,7 +73,7 @@ def parse_questions(markdown_text):
 
         out.append({
             "num": h.group(1),
-            "text": re.sub(r"\s+", " ", h.group(2)).strip(),
+            "text": re.sub(r"\s+", " ", _demphasis(h.group(2))).strip(),
             "cite": cite,
             "cite_label": cite_label,
             "strong": _field(block, STRONG_LABEL),

@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groundwork — case study</title>
+<meta name="description" content="Interview questions that show their working — a capstone project by Jayaprakash Karthikeyan.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --paper:#F6F7F4; --paper-deep:#EDEFEA; --card:#FFFFFF;
+  --ink:#16303F; --ink-soft:#5A7183; --ink-faint:#8C9CA8; --rule:#DCE1DC;
+  --verified:#1D6B4C; --verified-bg:#EBF2ED; --flag:#9C3225; --flag-bg:#F7EDEB;
+  --display:'Source Serif 4',Georgia,serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --mono:'Geist Mono',ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--verified)}
+img{max-width:100%;height:auto;display:block}
+
+/* ---- masthead ---- */
+header{padding:2rem 0 2.5rem;border-bottom:2px solid var(--ink)}
+.back{display:inline-block;font-size:.85rem;color:var(--ink-soft);text-decoration:none;
+  margin-bottom:1.8rem;font-weight:500}
+.back:hover{color:var(--ink)}
+.lock{display:flex;align-items:center;gap:.6rem;margin-bottom:1.6rem}
+.lock svg{width:2rem;height:2rem;color:var(--ink)}
+.lock .wd{font-family:var(--display);font-weight:600;font-size:1.9rem;letter-spacing:-.015em}
+h1{font-family:var(--display);font-weight:600;font-size:2.7rem;line-height:1.12;
+  letter-spacing:-.016em;margin:0 0 1rem;max-width:20ch}
+.lede{font-size:1.08rem;color:var(--ink-soft);max-width:60ch;margin:0 0 .6rem}
+.prog{font-family:var(--mono);font-size:.75rem;font-weight:500;color:var(--ink-faint);
+  margin-top:1.4rem;letter-spacing:.02em}
+
+/* ---- try it now ---- */
+.cta{display:flex;gap:.7rem;flex-wrap:wrap;margin:2rem 0 .4rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:5px;font-weight:600;
+  font-size:.95rem;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:var(--paper)}
+.btn.s{background:transparent;color:var(--ink)}
+.btn:hover{opacity:.85}
+.todo{background:var(--flag-bg);border-left:3px solid var(--flag);padding:.7rem .9rem;
+  font-size:.85rem;color:var(--flag);margin:1rem 0;border-radius:0 4px 4px 0}
+.todo code{font-family:var(--mono);font-size:.8rem}
+
+/* ---- sections ---- */
+section{padding:3rem 0;border-bottom:1px solid var(--rule)}
+.num{font-family:var(--mono);font-size:.72rem;font-weight:500;color:var(--flag);
+  letter-spacing:.05em}
+h2{font-family:var(--display);font-weight:600;font-size:1.75rem;line-height:1.2;
+  letter-spacing:-.01em;margin:.3rem 0 1rem;max-width:26ch}
+h3{font-size:1rem;font-weight:600;margin:1.9rem 0 .5rem}
+p{max-width:68ch;margin:0 0 1rem}
+.small{font-size:.9rem;color:var(--ink-soft)}
+ul{max-width:68ch;padding-left:1.1rem;margin:0 0 1rem}
+li{margin-bottom:.45rem}
+
+/* ---- figure ---- */
+figure{margin:1.6rem 0;background:var(--card);border:1px solid var(--rule);
+  border-radius:6px;overflow:hidden}
+figure img{width:100%}
+figcaption{font-size:.84rem;color:var(--ink-soft);padding:.7rem .95rem;
+  border-top:1px solid var(--rule);background:var(--paper)}
+
+/* ---- stat row ---- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;
+  overflow:hidden;margin:1.6rem 0}
+.stat{background:var(--card);padding:1.1rem 1rem}
+.stat .v{font-size:2rem;font-weight:600;letter-spacing:-.03em;
+  font-variant-numeric:tabular-nums;line-height:1}
+.stat .v.g{color:var(--verified)}
+.stat .k{font-size:.8rem;color:var(--ink-soft);margin-top:.35rem;line-height:1.35}
+
+/* ---- table ---- */
+table{width:100%;border-collapse:collapse;margin:1.4rem 0;font-size:.92rem}
+th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--rule)}
+th{font-weight:600;font-size:.78rem;letter-spacing:.03em;color:var(--ink-soft);
+  text-transform:uppercase}
+td.n{font-variant-numeric:tabular-nums;font-weight:600}
+td.g{color:var(--verified)}
+tr:last-child td{border-bottom:0}
+
+/* ---- callout ---- */
+.note{border-left:2px solid var(--verified);background:var(--verified-bg);
+  padding:.9rem 1.1rem;border-radius:0 5px 5px 0;margin:1.4rem 0}
+.note.warn{border-left-color:var(--flag);background:var(--flag-bg)}
+.note p{margin:0;font-size:.94rem}
+.note p + p{margin-top:.6rem}
+
+/* ---- decision list ---- */
+.dec{border-top:1px solid var(--rule);padding:1rem 0}
+.dec h4{margin:0 0 .3rem;font-size:.97rem;font-weight:600}
+.dec p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.dec .trade{color:var(--flag);font-weight:500}
+
+/* ---- stack ---- */
+.stack{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}
+.chip{font-family:var(--mono);font-size:.76rem;padding:.3rem .6rem;
+  background:var(--paper-deep);border:1px solid var(--rule);border-radius:4px}
+
+/* ---- video ---- */
+.video{position:relative;padding-bottom:56.25%;height:0;background:var(--paper-deep);
+  border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+
+/* ---- sources ---- */
+ol.src{font-size:.87rem;max-width:72ch;padding-left:1.3rem}
+ol.src li{margin-bottom:.75rem;line-height:1.5}
+ol.src a{word-break:break-word}
+
+footer{padding:2.5rem 0 4rem;font-size:.85rem;color:var(--ink-faint)}
+
+@media (max-width:640px){
+  h1{font-size:1.95rem}
+  h2{font-size:1.4rem}
+  header{padding:2.5rem 0 2rem}
+  section{padding:2.2rem 0}
+  .btn{display:block;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+  <a class="back" href="./">← Jayaprakash Karthikeyan</a>
+  <div class="lock">
+    <svg viewBox="0 0 64 64" role="img" aria-label="Groundwork">
+      <rect x="11" y="13" width="42" height="6" rx="1.5" fill="#1D6B4C"/>
+      <path d="M32 24 L48 50 H16 Z" fill="none" stroke="currentColor"
+            stroke-width="5.5" stroke-linejoin="round"/>
+    </svg>
+    <span class="wd">Groundwork</span>
+  </div>
+
+  <h1>Interview questions that show their working.</h1>
+  <p class="lede">An interview preparation tool where every question quotes the line of
+  the job posting it came from — and the app checks that quote is really there before
+  you see it.</p>
+
+  <div class="cta">
+    <a class="btn p" href="APP_URL">Open the live app</a>
+    <a class="btn s" href="https://github.com/Jayaprakash1107/interview-coach">View the code</a>
+    <a class="btn s" href="#demo">Watch the 3-minute demo</a>
+  </div>
+
+  <div class="todo">
+    <strong>Before publishing:</strong> replace <code>APP_URL</code> above with your
+    Streamlit Cloud link, and <code>VIDEO_ID</code> in the demo section with your
+    YouTube video ID. Both appear only once.
+  </div>
+
+  <p class="prog">JAYAPRAKASH KARTHIKEYAN · M.S. INFORMATION TECHNOLOGY, GENERATIVE AI
+  CONCENTRATION · CLARK UNIVERSITY · CAPSTONE 2026</p>
+</div>
+</header>
+
+<!-- 2 ------------------------------------------------------------------ -->
+<section>
+<div class="wrap">
+  <div class="num">02</div>
+  <h2>The pitch</h2>
+
+  <p>Ask any chatbot for interview questions and you get six good-sounding ones back.
+  Some are drawn from the posting you pasted. Others come from what the model assumes a
+  job with that title involves. Nothing on screen tells you which is which, and you find
+  out in the interview.</p>
+
+  <p><strong>Groundwork is an interview preparation tool that refuses to let that
+  ambiguity exist.</strong> Every question it generates must quote the exact line of the
+  posting it was drawn from, and every one of those quotes is searched for in the source
+  text before the question is displayed. Quotes that are found are marked verified.
+  Quotes that are not found are marked failed — and still shown, because hiding a
+  failure would make the tool look better and make it less useful.</p>
+
+  <p>It then does something no chatbot does: it tells you what it <em>missed</em>. The
+  app maps the posting's requirements against the questions it produced, shows which
+  requirements have no question attached, and offers to generate questions for exactly
+  those gaps.</p>
+
+  <p>It is built for candidates preparing for a specific role — early-career applicants
+  and career changers who are preparing from a job posting and have no way to tell
+  grounded advice from plausible invention.</p>
+
+  <p>Measured across 12 job postings, 96% of the questions Groundwork produced carried a
+  citation that verified against the source, against 85% for an equivalent prompt without
+  grounding constraints.</p>
+
+  <p><strong>My role:</strong> sole developer and designer. I built the pipeline, the
+  prompts, the verification layer, the evaluation harness, the interface and the visual
+  identity.</p>
+</div>
+</section>
+
+<!-- 3 ------------------------------------------------------------------ -->
+<section>
+<div class="wrap">
+  <div class="num">03</div>
+  <h2>The problem worth solving</h2>
+
+  <p>Candidates increasingly prepare for interviews with generative AI. Pew Research
+  Center found that 21% of U.S. workers now use AI in their job, up from 16% a year
+  earlier, with use rising fastest among degree-holders (Lin, 2025) — the same population
+  doing the most structured job searching.</p>
+
+  <p>The problem is not that these tools give bad questions. It is that they give a
+  <em>mixture</em>, with no way to tell the parts apart:</p>
+
+  <ul>
+    <li><strong>Grounded questions</strong> drawn from the posting's actual
+    responsibilities and requirements.</li>
+    <li><strong>Invented questions</strong> generated from the model's prior about what
+    that job title usually involves — which may be nothing like this employer's role.</li>
+  </ul>
+
+  <p>This is a well-documented failure mode. Language models produce fluent, confident
+  source attributions that do not correspond to any real source, and retrieval-augmented
+  systems rarely decline to answer even when they should: in one benchmark, hallucination
+  rates for scientific citations ran from 87.6% down to 65.4% depending on the retrieval
+  setup, while abstention fell to near zero (Tilwani et al., 2024). Surveys of the field
+  describe faithfulness failures as intrinsic to how these systems generate text, not as
+  a bug awaiting a patch (Huang et al., 2024).</p>
+
+  <p><strong>What it costs the candidate.</strong> Preparation time spent on the wrong
+  material, and — the expensive part — walking into an interview unprepared for
+  requirements that were written plainly in the posting. The cost is invisible until the
+  moment it is unrecoverable.</p>
+
+  <div class="note warn">
+    <p><strong>Quantified from this project's own measurement:</strong> running an
+    ungrounded prompt across 12 postings, 15% of the questions it produced carried a
+    citation that did not appear in the source posting. A candidate using that output has
+    no way to identify which 15%.</p>
+  </div>
+</div>
+</section>
+
+<!-- 4 ------------------------------------------------------------------ -->
+<section>
+<div class="wrap">
+  <div class="num">04</div>
+  <h2>Why now</h2>
+
+  <figure>
+    <img src="img/market.png" alt="Bar chart of World Economic Forum Future of Jobs Report 2025 findings: 59% of workers need reskilling by 2030, 50% of employers reorienting toward AI, 77% planning to upskill, 39% of job skills expected to change.">
+    <figcaption>World Economic Forum, <em>Future of Jobs Report 2025</em>. Employer survey
+    data on how fast role requirements are changing.</figcaption>
+  </figure>
+
+  <p>The World Economic Forum projects 170 million new roles created and 92 million
+  displaced by 2030, a net gain of 78 million, with 39% of current job skills expected to
+  change and 59 of every 100 workers needing reskilling or upskilling (World Economic
+  Forum, 2025). Half of employers plan to reorient their business toward AI.</p>
+
+  <p>The consequence for interview preparation is direct: <strong>job postings are
+  drifting away from what a role used to involve.</strong> Preparation built on a model's
+  prior about a job title is preparation for the job as it was, not the job as advertised.
+  The specific posting in front of you is the only reliable source, which is exactly what
+  Groundwork forces the questions to come from.</p>
+
+  <h3>Existing solutions and their gaps</h3>
+  <ul>
+    <li><strong>General chatbots</strong> produce questions instantly and for free, but
+    offer no provenance and no way to distinguish posting-derived from invented content.</li>
+    <li><strong>Commercial interview-prep platforms</strong> offer large question banks
+    organised by role and company, which is the opposite of posting-specific — two
+    companies hiring the same title want different things.</li>
+    <li><strong>Mock-interview tools</strong> focus on delivery and fluency rather than
+    on whether the content being rehearsed is the right content.</li>
+  </ul>
+
+  <p>None of them answer the question Groundwork answers: <em>where did this question
+  come from, and can you prove it?</em></p>
+
+  <h3>How AI is changing the field</h3>
+  <p>Hiring itself is being automated on the employer side, and regulators have responded:
+  the EU AI Act classifies AI systems used for recruitment and selection, including those
+  that "analyse and filter job applications, and to evaluate candidates," as high-risk
+  (European Parliament &amp; Council of the European Union, 2024, Annex III). Candidates
+  are facing increasingly automated screening while preparing with tools that offer them
+  no comparable rigour. Groundwork is deliberately built on the candidate side of that
+  asymmetry.</p>
+</div>
+</section>
+
+<!-- 5 ------------------------------------------------------------------ -->
+<section>
+<div class="wrap">
+  <div class="num">05</div>
+  <h2>How I built it</h2>
+
+  <figure>
+    <img src="img/architecture.png" alt="Architecture diagram: input routing, generation, citation verification, and the coverage and practice loop.">
+    <figcaption>End to end. Generation is never trusted — every citation, including those
+    in gap-filling questions, returns through the same verifier.</figcaption>
+  </figure>
+
+  <div class="stack">
+    <span class="chip">Python 3.13</span><span class="chip">Streamlit</span>
+    <span class="chip">Groq API</span><span class="chip">openai/gpt-oss-120b</span>
+    <span class="chip">SQLite</span><span class="chip">pandas</span>
+    <span class="chip">matplotlib</span><span class="chip">Playwright</span>
+    <span class="chip">Streamlit Community Cloud</span>
+  </div>
+
+  <h3>Key design decisions, and what each one cost</h3>
+
+  <div class="dec">
+    <h4>Verification by exact substring match, not semantic similarity</h4>
+    <p>A citation is checked by normalising formatting — case, whitespace, smart quotes,
+    dash shape, markdown emphasis — and then searching for the phrase in the source text.
+    Normalisation deliberately never touches wording. <span class="trade">Tradeoff:</span>
+    a correct paraphrase is marked as failed. That is intended. The claim being checked is
+    that the quote is verbatim, and a similarity threshold would let the system pass on
+    text the posting never contained, which would make the number meaningless.</p>
+  </div>
+
+  <div class="dec">
+    <h4>Input routing by rule, not by model call</h4>
+    <p>Whether input is a full posting or a bare job title is decided by word count plus a
+    list of 18 phrases that only appear in real postings. <span class="trade">Tradeoff:</span>
+    a rule is less flexible than a classifier, but it is instant, free, and returns the same
+    answer every time — which matters because the app tells the user which mode fired, and
+    that claim should be predictable.</p>
+  </div>
+
+  <div class="dec">
+    <h4>Failed citations are displayed, not filtered out</h4>
+    <p>A question whose quote cannot be found is shown in red rather than dropped.
+    <span class="trade">Tradeoff:</span> the product looks less polished. Filtering would
+    have raised the apparent quality while removing the user's ability to see when the
+    model invented something — which is the one thing this tool exists to surface.</p>
+  </div>
+
+  <div class="dec">
+    <h4>Coverage measured against bulleted requirements only</h4>
+    <p>The coverage map parses the posting's bulleted responsibility and requirement lines
+    and ignores prose paragraphs. <span class="trade">Tradeoff:</span> requirements stated
+    in prose are not counted, so coverage is measured against the structured part of a
+    posting. Counting the company blurb would have inflated the number without telling the
+    user anything useful.</p>
+  </div>
+
+  <div class="dec">
+    <h4>Typefaces bundled into the repository rather than fetched from a CDN</h4>
+    <p>Fonts are subset to the characters the app renders and embedded in the stylesheet.
+    <span class="trade">Tradeoff:</span> about 78KB of added payload, against a dependency
+    that silently failed in testing and degraded the entire interface to a fallback font
+    without any error.</p>
+  </div>
+
+  <figure>
+    <img src="img/ui-questions.png" alt="The app showing generated questions, each with a verified citation from the posting.">
+    <figcaption>Each question carries its source line. The strip at the top reports how
+    many citations verified out of how many were offered.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="img/ui-coverage.png" alt="Coverage map showing which posting requirements have questions and which do not.">
+    <figcaption>Coverage. Green with a number means that requirement is covered, and by
+    which question. Grey means nothing asked about it.</figcaption>
+  </figure>
+</div>
+</section>
+
+<!-- 6 ------------------------------------------------------------------ -->
+<section id="demo">
+<div class="wrap">
+  <div class="num">06</div>
+  <h2>See it in action</h2>
+  <div class="video">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Groundwork demo"
+      allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
+      allowfullscreen></iframe>
+  </div>
+  <p class="small" style="margin-top:.8rem">Three minutes: generating questions from a
+  real posting, the verification layer, and the coverage map.</p>
+</div>
+</section>
+
+<!-- 7 ------------------------------------------------------------------ -->
+<section>
+<div class="wrap">
+  <div class="num">07</div>
+  <h2>Proof it works</h2>
+
+  <p>The project's central claim — that questions are grounded in the posting — is
+  testable, so I built an evaluation harness that tests it rather than asserting it.</p>
+
+  <h3>Method</h3>
+  <p>Twelve job postings spanning roles, seniorities and lengths were run through two
+  prompts: the one the app ships, and a naive prompt requesting the <em>same output
+  format</em> with none of the grounding constraints. Holding the format constant means
+  the comparison measures grounding discipline rather than parsing luck. Both arms were
+  parsed and verified by the same functions the running app calls, so the difference
+  between them is the prompt, not the measurement.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="v g">96%</div><div class="k">of questions carried a
+      verified citation</div></div>
+    <div class="stat"><div class="v g">96%</div><div class="k">of offered citations
+      were real</div></div>
+    <div class="stat"><div class="v">+11</div><div class="k">points over the ungrounded
+      baseline</div></div>
+    <div class="stat"><div class="v">144</div><div class="k">questions measured across
+      12 postings</div></div>
+  </div>
+
+  <table>
+    <tr><th>Metric</th><th>Groundwork</th><th>Naive prompt</th></tr>
+    <tr><td>Questions carrying a verified citation</td><td class="n g">96%</td><td class="n">85%</td></tr>
+    <tr><td>Offered citations that were real</td><td class="n g">96%</td><td class="n">85%</td></tr>
+    <tr><td>Posting requirements covered</td><td class="n">59%</td><td class="n">60%</td></tr>
+    <tr><td>Generic questions per posting</td><td class="n">0.00</td><td class="n">0.00</td></tr>
+    <tr><td>Responses the parser could not read</td><td class="n">0</td><td class="n">0</td></tr>
+  </table>
+
+  <figure>
+    <img src="img/results.png" alt="Bar chart comparing the grounded prompt against the naive prompt on verified citations, citation precision, and requirement coverage.">
+    <figcaption>Grounded prompt versus naive prompt, same 12 postings, same verification
+    code.</figcaption>
+  </figure>
+
+  <h3>What I changed because of what I found</h3>
+
+  <div class="note">
+    <p><strong>The evaluation found a defect in my own verifier.</strong> The first run
+    reported 82%, with two postings scoring zero out of six. A gradual failure looks like
+    three out of six; scoring zero twice is the signature of a bug.</p>
+    <p>Inspecting the saved responses showed two parsing faults. The model sometimes
+    bolded the citation label (<code>**Grounded in:**</code>), which my regex did not
+    match, so no citation was extracted at all. It also sometimes wrapped quoted text in
+    markdown emphasis, so the verifier compared asterisks against a posting that had none
+    and marked <em>correct</em> citations as hallucinations.</p>
+    <p>Both were bugs in the application, not only in the evaluation — users were seeing
+    false "not in the posting" flags on accurate citations, which is the worst possible
+    failure for a tool whose entire purpose is trustworthy verification. I fixed the
+    parser to strip emphasis when extracting a citation, leaving the verification
+    semantics untouched, and re-scored the <em>identical</em> model responses: 82% → 96%.</p>
+  </div>
+
+  <h3>Other changes driven by feedback</h3>
+  <ul>
+    <li><strong>Role mode.</strong> My faculty advisor pointed out that a user might type
+    only two words. The app now detects bare job titles and switches to a separate prompt,
+    stating which mode it used rather than silently producing ungrounded output.</li>
+    <li><strong>Visual identity.</strong> Feedback that the original mark was too simple
+    led to six alternative directions; the final mark is a surveyor's benchmark — the
+    verified reference point everything else is measured from.</li>
+    <li><strong>Font delivery.</strong> Testing revealed the stylesheet's web fonts were
+    silently failing to load and the interface was rendering in a system fallback. Fonts
+    are now bundled in the repository.</li>
+  </ul>
+
+  <h3>Limits of this evidence</h3>
+  <ul>
+    <li>Twelve postings, one run per arm. The gap is directional, not a confidence
+    interval; the raw responses are committed so any figure can be re-derived.</li>
+    <li>Postings were authored to span roles rather than scraped, so they are
+    representative inputs, not a random sample of the market.</li>
+    <li>Verification proves a quote is present. It does not prove the question is a
+    <em>good</em> question about that line — no automatic check here makes that judgement.</li>
+    <li>No human usability study has been completed. Scores are mechanical.</li>
+  </ul>
+</div>
+</section>
+
+<!-- 8 ------------------------------------------------------------------ -->
+<section>
+<div class="wrap">
+  <div class="num">08</div>
+  <h2>Responsible AI</h2>
+
+  <h3>Where AI is used, and where it is deliberately not</h3>
+  <p>A language model generates questions and scores answers. It does <strong>not</strong>
+  decide input routing, which is a deterministic rule, and it does <strong>not</strong>
+  verify its own citations — verification is ordinary string matching over the source
+  text. The checking layer is deliberately not a model, because a model asked to grade its
+  own faithfulness is subject to the same failure being tested for.</p>
+
+  <h3>Candidate-side by design</h3>
+  <p>The EU AI Act classifies systems used to filter applications or evaluate candidates
+  as high-risk (European Parliament &amp; Council of the European Union, 2024, Annex III).
+  Groundwork sits on the other side: it is used by the candidate, makes no employment
+  decision, and is never shown to an employer. That boundary was a design constraint from
+  the start, not a legal workaround — the same verification idea applied to screening
+  applicants would carry obligations this project is not equipped to meet.</p>
+
+  <h3>Hallucination and transparency</h3>
+  <p>The NIST Generative AI Profile identifies confabulation — confidently stated false
+  content — as a core generative AI risk (National Institute of Standards and Technology,
+  2024). Groundwork's response is structural rather than rhetorical: the system assumes
+  the model will sometimes invent sources, checks every citation mechanically, and
+  surfaces failures in the interface rather than suppressing them. The app states in
+  plain language that scores come from a language model and that two runs on the same
+  answer can differ by a point, so the trend across attempts matters more than any single
+  number.</p>
+
+  <h3>Bias</h3>
+  <p>Grounding is itself a bias control. A model asked for questions about a job title
+  draws on its prior for that title, and those priors carry the demographic and
+  industry skews of the training data. Forcing every question back to a quoted line from
+  the posting constrains the output to what this employer actually wrote. The prompt also
+  forbids generic questions, measured at 0.00 per posting in evaluation. What remains
+  uncontrolled is the scoring rubric, which may reward communication styles typical of
+  some backgrounds over others — this is a known, unmeasured limitation.</p>
+
+  <h3>Privacy and security</h3>
+  <ul>
+    <li>No account, no email, no CV upload. The user types a display name only.</li>
+    <li>Job postings and answers are sent to the Groq API for inference and are not
+    retained by the application beyond the practice history.</li>
+    <li>Practice history is stored in a local SQLite file. The interface states that a
+    redeploy clears it and provides export, so the user controls their own data.</li>
+    <li>The API key is read from an environment variable or platform secrets and is
+    absent from the repository, which is enforced by <code>.gitignore</code>.</li>
+    <li>The app is read-only with respect to the user's system — nothing is written
+    outside its own database.</li>
+  </ul>
+
+  <h3>Standards followed</h3>
+  <p>The NIST AI Risk Management Framework and its Generative AI Profile informed the
+  treatment of confabulation, transparency and documented limitations (National Institute
+  of Standards and Technology, 2023, 2024). The EU AI Act's high-risk definitions informed
+  the decision to remain candidate-side.</p>
+</div>
+</section>
+
+<!-- 9 ------------------------------------------------------------------ -->
+<section>
+<div class="wrap">
+  <div class="num">09</div>
+  <h2>Business impact and what's next</h2>
+
+  <h3>Value</h3>
+  <p>For a university career centre or bootcamp, the asset is not the question generator —
+  it is the verification layer and the coverage map. A careers adviser can see at a glance
+  which requirements a student has not prepared for, which converts a subjective coaching
+  conversation into a specific checklist. For an individual, the value is avoiding
+  preparation spent on requirements the employer never mentioned.</p>
+
+  <h3>Cost and adoption path</h3>
+  <ul>
+    <li><strong>Current cost: zero.</strong> Groq's free tier for inference, Streamlit
+    Community Cloud for hosting, SQLite for storage.</li>
+    <li><strong>Adoption:</strong> a web link. No installation, no account, no training.</li>
+    <li><strong>At institutional scale,</strong> inference becomes the only meaningful
+    cost, and the architecture is model-agnostic — the provider is one constant.</li>
+  </ul>
+
+  <h3>Current limitations</h3>
+  <ul>
+    <li>Practice history lives on the server and is cleared by a redeploy; export is manual.</li>
+    <li>Coverage reads bulleted requirements only, missing those written in prose.</li>
+    <li>Verification is exact-match, so a legitimately paraphrased citation fails.</li>
+    <li>No human usability testing has been completed.</li>
+    <li>Evaluated on one model at one temperature, across twelve authored postings.</li>
+  </ul>
+
+  <h3>Roadmap</h3>
+  <ul>
+    <li><strong>Next:</strong> usability sessions with five job seekers; extend coverage
+    parsing to prose requirements; broaden the evaluation set with scraped live postings.</li>
+    <li><strong>Then:</strong> durable per-user storage; spoken answers via transcription,
+    since the failure mode in real interviews is delivery, not drafting.</li>
+    <li><strong>Later:</strong> a careers-adviser view aggregating coverage gaps across a
+    cohort, and evaluation across multiple models to test whether grounding gains hold.</li>
+  </ul>
+</div>
+</section>
+
+<!-- 10 ----------------------------------------------------------------- -->
+<section>
+<div class="wrap">
+  <div class="num">10</div>
+  <h2>About me and this project</h2>
+
+  <p><strong>Target role:</strong> Generative AI / LLM Engineer — building production
+  LLM pipelines, retrieval and grounding systems, and the evaluation that keeps them
+  honest.</p>
+
+  <h3>What this project demonstrates</h3>
+  <ul>
+    <li>Prompt engineering held to a measurable standard rather than an impression.</li>
+    <li>Building an evaluation harness and an ablation, and acting on what it returned.</li>
+    <li>Treating model output as untrusted input and designing a verification layer
+    around it.</li>
+    <li>End-to-end delivery: pipeline, persistence, interface, visual identity,
+    deployment.</li>
+    <li>Writing down limitations precisely enough to be argued with.</li>
+  </ul>
+
+  <h3>Reflection</h3>
+  <p>The most useful thing I learned on this project had nothing to do with prompting.
+  It was that a claim I had not measured was not a claim at all.</p>
+
+  <p>For most of the build I believed the grounding worked, because I had looked at the
+  output and it looked right. Writing the evaluation harness felt like paperwork — I was
+  confirming something I already knew. Then the first run came back at 82% with two
+  postings scoring zero, and the zeros turned out to be my own parser silently discarding
+  citations and my own verifier marking correct quotes as hallucinations. Users had been
+  seeing accurate citations flagged red. I had been looking at that interface for weeks
+  and had not seen it, because I was reading the output as its author rather than testing
+  it as an adversary.</p>
+
+  <p>Fixing the parser and re-scoring the same responses moved the figure to 96%. The
+  number mattered less than what produced it: the measurement found a defect that review
+  had not. I had been treating evaluation as something you do to report a result, when it
+  is actually how you find out what you built.</p>
+
+  <p>The second lesson was narrower and more uncomfortable. Twice I presented work as
+  finished when I had verified it only in my own environment — most memorably a typeface
+  change I could not confirm was reaching the browser, which it was not. Shipping is not
+  the same as verifying, and "it works for me" is a statement about me, not the software.</p>
+
+  <h3>Credits and third-party assets</h3>
+  <ul>
+    <li>Sole developer. No teammates on implementation.</li>
+    <li>Typefaces: Source Serif 4 (Adobe, SIL OFL), Inter (Rasmus Andersson, SIL OFL),
+    Geist Mono (Vercel, SIL OFL), via the Fontsource distribution.</li>
+    <li>Inference: Groq, model <code>openai/gpt-oss-120b</code>. Framework: Streamlit.</li>
+    <li>Logo, interface design, diagrams and all written content are original to this
+    project.</li>
+    <li>The twelve evaluation postings were authored for this project and are not
+    reproductions of real job advertisements.</li>
+  </ul>
+
+  <h3>AI use disclosure</h3>
+  <p>Generative AI was used substantially in this project and is disclosed in detail here
+  because the project is itself about AI honesty.</p>
+  <ul>
+    <li><strong>Claude (Anthropic)</strong> — used as a pair-programming and writing
+    partner across the whole build: drafting and refactoring Python, designing the
+    evaluation harness and its known-answer tests, diagnosing the parser defect described
+    above, CSS and visual design iteration, the logo exploration, and drafting this
+    showcase. All code was reviewed, run and tested by me before shipping.</li>
+    <li><strong>Groq, <code>openai/gpt-oss-120b</code></strong> — the inference model
+    inside the product. It generates questions and scores answers at runtime.</li>
+    <li><strong>What was not AI-generated:</strong> the project concept and the grounding
+    thesis; the decision to display rather than hide failed citations; the evaluation
+    design choice to hold output format constant across arms; the interpretation of
+    results; and this reflection.</li>
+    <li><strong>Verification:</strong> every statistic cited here was checked against its
+    primary source, and every measured figure comes from a logged run whose raw output is
+    committed to the repository.</li>
+  </ul>
+
+  <h3>Sources</h3>
+  <ol class="src">
+    <li>Alansari, A., &amp; Luqman, H. (2025). <em>Large language models
+      hallucination: A comprehensive survey</em>. arXiv.
+      <a href="https://arxiv.org/abs/2510.06265">https://arxiv.org/abs/2510.06265</a></li>
+
+    <li>European Parliament &amp; Council of the European Union. (2024).
+      <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial
+      intelligence (Artificial Intelligence Act)</em>. EUR-Lex.
+      <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689</a></li>
+
+    <li>Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., Chen, Q., Peng, W.,
+      Feng, X., Qin, B., &amp; Liu, T. (2024). <em>A survey on hallucination in large
+      language models: Principles, taxonomy, challenges, and open questions</em>. arXiv.
+      <a href="https://arxiv.org/abs/2311.05232">https://arxiv.org/abs/2311.05232</a></li>
+
+    <li>Lin, L. (2025, October 6). <em>About 1 in 5 U.S. workers now use AI in their job,
+      up since last year</em>. Pew Research Center.
+      <a href="https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/">https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/</a></li>
+
+    <li>National Institute of Standards and Technology. (2023). <em>Artificial
+      intelligence risk management framework (AI RMF 1.0)</em> (NIST AI 100-1).
+      U.S. Department of Commerce.
+      <a href="https://www.nist.gov/itl/ai-risk-management-framework">https://www.nist.gov/itl/ai-risk-management-framework</a></li>
+
+    <li>National Institute of Standards and Technology. (2024). <em>Artificial
+      intelligence risk management framework: Generative artificial intelligence
+      profile</em> (NIST AI 600-1). U.S. Department of Commerce.
+      <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence</a></li>
+
+    <li>Pew Research Center. (2025, February 25). <em>U.S. workers are more worried than
+      hopeful about future AI use in the workplace</em>.
+      <a href="https://www.pewresearch.org/social-trends/2025/02/25/u-s-workers-are-more-worried-than-hopeful-about-future-ai-use-in-the-workplace/">https://www.pewresearch.org/social-trends/2025/02/25/u-s-workers-are-more-worried-than-hopeful-about-future-ai-use-in-the-workplace/</a></li>
+
+    <li>Schreieder, T., Schopf, T., &amp; Färber, M. (2025). <em>Attribution, citation,
+      and quotation: A survey of evidence-based text generation with large language
+      models</em>. arXiv.
+      <a href="https://arxiv.org/abs/2508.15396">https://arxiv.org/abs/2508.15396</a></li>
+
+    <li>Tilwani, D., Saxena, Y., Mohammadi, S., Padia, A., Raff, E., Sheth, A.,
+      Parthasarathy, S., &amp; Gaur, M. (2024). <em>Abstention vs. hallucination:
+      Benchmarking LLM source attribution for scientific citations</em>. arXiv.
+      <a href="https://arxiv.org/abs/2405.02228">https://arxiv.org/abs/2405.02228</a></li>
+
+    <li>World Economic Forum. (2025). <em>The future of jobs report 2025</em>.
+      <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025">https://www.weforum.org/publications/the-future-of-jobs-report-2025</a></li>
+  </ol>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+  Groundwork · Jayaprakash Karthikeyan · M.S. Information Technology, Generative AI
+  Concentration · Clark University, 2026 ·
+  <a href="https://github.com/Jayaprakash1107/interview-coach">Source code</a>
+</div>
+</footer>
+
+</body>
+</html>

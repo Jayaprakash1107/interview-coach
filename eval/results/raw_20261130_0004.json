@@ -1,0 +1,1100 @@
+[
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 4,
+  "coverage": 0.5,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "Can you walk me through how you would design, build, and maintain a Tableau dashboard that tracks retention, churn, and expansion revenue?",
+    "cite": "Build and maintain dashboards in Tableau covering retention, churn and expansion revenue",
+    "verified": true
+   },
+   {
+    "question": "Describe your process for writing and optimizing SQL queries in Snowflake, especially when creating models that other analysts will rely on.",
+    "cite": "Write and optimize SQL against a Snowflake warehouse, including models that other analysts depend on",
+    "verified": true
+   },
+   {
+    "question": "Give an example of a time you partnered with a non\u2011technical stakeholder to clarify a vague business question and then presented the analysis to senior leadership.",
+    "cite": "Partner with non-technical stakeholders to turn vague questions into measurable analyses, and present findings to directors",
+    "verified": true
+   },
+   {
+    "question": "Tell me about a situation where you identified a data\u2011quality problem and worked with the data\u2011engineering team to resolve it.",
+    "cite": "Investigate data quality issues and drive them to resolution with the data engineering team",
+    "verified": true
+   },
+   {
+    "question": "If a product manager asks, \u201cWhy are we losing customers?\u201d how would you structure the analysis to turn that vague question into measurable insights?",
+    "cite": "turn vague questions into measurable analyses",
+    "verified": true
+   },
+   {
+    "question": "Imagine you have built a Snowflake model that several analysts use daily; what steps would you take to ensure its reliability and maintainability over time?",
+    "cite": "including models that other analysts depend on",
+    "verified": true
+   }
+  ],
+  "posting": "01_data_analyst",
+  "arm": "grounded",
+  "raw": "**1. Can you walk me through how you would design, build, and maintain a Tableau dashboard that tracks retention, churn, and expansion revenue?**  \n- Grounded in: \"Build and maintain dashboards in Tableau covering retention, churn and expansion revenue\"  \n- Strong answer includes: a step\u2011by\u2011step process (understanding metrics, data sources, ETL, Tableau data modeling, visualization choices, performance optimization, version control, and a maintenance plan with monitoring and stakeholder feedback).  \n- Weak answer sounds like: \u201cI would just drag\u2011and\u2011drop some charts in Tableau.\u201d  \n\n**2. Describe your process for writing and optimizing SQL queries in Snowflake, especially when creating models that other analysts will rely on.**  \n- Grounded in: \"Write and optimize SQL against a Snowflake warehouse, including models that other analysts depend on\"  \n- Strong answer includes: knowledge of Snowflake\u2019s architecture, use of clustering keys, result\u2011set caching, query profiling, modular CTEs, testing, documentation, and a hand\u2011off strategy (code reviews, versioning, monitoring).  \n- Weak answer sounds like: \u201cI just write SELECT statements and hope they run fast.\u201d  \n\n**3. Give an example of a time you partnered with a non\u2011technical stakeholder to clarify a vague business question and then presented the analysis to senior leadership.**  \n- Grounded in: \"Partner with non-technical stakeholders to turn vague questions into measurable analyses, and present findings to directors\"  \n- Strong answer includes: how you elicited requirements, translated them into metrics, performed the analysis, created a clear narrative, used visual aids, and handled Q&A with directors.  \n- Weak answer sounds like: \u201cI usually just send them a spreadsheet.\u201d  \n\n**4. Tell me about a situation where you identified a data\u2011quality problem and worked with the data\u2011engineering team to resolve it.**  \n- Grounded in: \"Investigate data quality issues and drive them to resolution with the data engineering team\"  \n- Strong answer includes: detection method (e.g., data profiling, alerts), impact assessment, communication with engineers, root\u2011cause analysis, remediation steps, and post\u2011fix validation.  \n- Weak answer sounds like: \u201cI just fixed the data myself in Excel.\u201d  \n\n**5. If a product manager asks, \u201cWhy are we losing customers?\u201d how would you structure the analysis to turn that vague question into measurable insights?**  \n- Grounded in: \"turn vague questions into measurable analyses\"  \n- Strong answer includes: defining hypotheses, selecting relevant retention/churn metrics, segmenting customers, building a data model, statistical testing, and delivering actionable recommendations.  \n- Weak answer sounds like: \u201cI would look at the churn rate and tell them it\u2019s high.\u201d  \n\n**6. Imagine you have built a Snowflake model that several analysts use daily; what steps would you take to ensure its reliability and maintainability over time?**  \n- Grounded in: \"including models that other analysts depend on\"  \n- Strong answer includes: documentation, unit tests, automated CI/CD pipelines, monitoring query performance, version control, change\u2011management communication, and establishing SLAs.  \n- Weak answer sounds like: \u201cI would just leave it as is and hope it works.\u201d  "
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 5,
+  "precision": 0.8333333333333334,
+  "grounded_rate": 0.8333333333333334,
+  "requirements": 8,
+  "requirements_covered": 5,
+  "coverage": 0.625,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "Can you walk me through a Tableau dashboard you built that tracked retention, churn, or expansion revenue? What were the key metrics, and how did you ensure the visualizations were actionable for the commercial team?",
+    "cite": "Build and maintain dashboards in Tableau covering retention, churn and expansion revenue",
+    "verified": true
+   },
+   {
+    "question": "Describe a time you wrote a complex SQL query or model in Snowflake that other analysts relied on. How did you optimize it for performance and maintainability?",
+    "cite": "Write and optimize SQL against a Snowflake warehouse, including models that other analysts depend on",
+    "verified": true
+   },
+   {
+    "question": "Tell me about a situation where a non\u2011technical stakeholder presented a vague business question. How did you translate it into a measurable analysis and present the findings to senior leadership?",
+    "cite": "Partner with non\u2011technical stakeholders to turn vague questions into measurable analyses, and present findings to directors",
+    "verified": false
+   },
+   {
+    "question": "Give an example of a data quality issue you uncovered. How did you investigate the root cause and collaborate with the data\u2011engineering team to resolve it?",
+    "cite": "Investigate data quality issues and drive them to resolution with the data engineering team",
+    "verified": true
+   },
+   {
+    "question": "How have you applied your 2+ years of production\u2011level SQL experience to support day\u2011to\u2011day business decisions? Provide a concrete example of the impact your work had.",
+    "cite": "2+ years of experience with SQL in a production analytics environment",
+    "verified": true
+   },
+   {
+    "question": "What role has Python played in your analytical workflow, and how do you decide when to use it versus SQL or Tableau?",
+    "cite": "Experience with Python for analysis is preferred",
+    "verified": true
+   }
+  ],
+  "posting": "01_data_analyst",
+  "arm": "naive",
+  "raw": "**1. Can you walk me through a Tableau dashboard you built that tracked retention, churn, or expansion revenue? What were the key metrics, and how did you ensure the visualizations were actionable for the commercial team?**  \n- Grounded in: \u201cBuild and maintain dashboards in Tableau covering retention, churn and expansion revenue\u201d  \n- Strong answer includes: a specific project description, the business problem, the data sources used, the metrics defined (e.g., cohort\u2011based retention, churn rate, net expansion MRR), design choices that highlight trends or outliers, how stakeholders interacted with the dashboard, and measurable impact (e.g., faster decision\u2011making, revenue uplift).  \n- Weak answer sounds like: \u201cI\u2019ve made a few dashboards in Tableau. I just drag\u2011and\u2011drop charts and the team can see the numbers.\u201d  \n\n---\n\n**2. Describe a time you wrote a complex SQL query or model in Snowflake that other analysts relied on. How did you optimize it for performance and maintainability?**  \n- Grounded in: \u201cWrite and optimize SQL against a Snowflake warehouse, including models that other analysts depend on\u201d  \n- Strong answer includes: context of the problem, the SQL constructs used (CTEs, window functions, clustering keys, materialized views), performance\u2011tuning steps (query profiling, pruning, caching), documentation or version\u2011control practices, and evidence of downstream analysts successfully using the model.  \n- Weak answer sounds like: \u201cI write SELECT statements and they work. I don\u2019t really think about performance.\u201d  \n\n---\n\n**3. Tell me about a situation where a non\u2011technical stakeholder presented a vague business question. How did you translate it into a measurable analysis and present the findings to senior leadership?**  \n- Grounded in: \u201cPartner with non\u2011technical stakeholders to turn vague questions into measurable analyses, and present findings to directors\u201d  \n- Strong answer includes: the initial ambiguous request, the clarification process (e.g., asking probing questions, defining success metrics), the analytical approach (data selection, methodology), the storytelling technique used in the presentation (visuals, narrative, actionable recommendations), and the outcome or decision that resulted.  \n- Weak answer sounds like: \u201cI just ask them what they need and then give them a spreadsheet.\u201d  \n\n---\n\n**4. Give an example of a data quality issue you uncovered. How did you investigate the root cause and collaborate with the data\u2011engineering team to resolve it?**  \n- Grounded in: \u201cInvestigate data quality issues and drive them to resolution with the data engineering team\u201d  \n- Strong answer includes: description of the anomaly (e.g., missing values, duplicated rows, mismatched timestamps), diagnostic steps (SQL audits, data lineage tracing, validation scripts), communication with engineers (ticketing, joint debugging, schema changes), and the final resolution plus any preventive measures implemented.  \n- Weak answer sounds like: \u201cI noticed some numbers looked off, I told the engineers and they fixed it.\u201d  \n\n---\n\n**5. How have you applied your 2+ years of production\u2011level SQL experience to support day\u2011to\u2011day business decisions? Provide a concrete example of the impact your work had.**  \n- Grounded in: \u201c2+ years of experience with SQL in a production analytics environment\u201d  \n- Strong answer includes: a specific routine (e.g., daily/weekly reporting, ad\u2011hoc queries for sales forecasts), the scale of data handled, reliability/monitoring practices, and quantifiable business impact (e.g., reduced reporting latency by 40%, identified $200K of at\u2011risk revenue).  \n- Weak answer sounds like: \u201cI\u2019ve been writing SQL for a couple of years. I just run queries when asked.\u201d  \n\n---\n\n**6. What role has Python played in your analytical workflow, and how do you decide when to use it versus SQL or Tableau?**  \n- Grounded in: \u201cExperience with Python for analysis is preferred\u201d  \n- Strong answer includes: examples of Python usage (data cleaning with pandas, statistical modeling, automation scripts, API data pulls), criteria for choosing Python over SQL (complex transformations, machine\u2011learning models, reproducibility), integration with Tableau (e.g., Tableau Prep or data extracts), and any libraries or best\u2011practice tools (e.g., Jupyter, pytest, CI/CD).  \n- Weak answer sounds like: \u201cI know a little Python, but I mostly use SQL and Tableau.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 0,
+  "verified": 0,
+  "precision": null,
+  "grounded_rate": 0.0,
+  "requirements": 11,
+  "requirements_covered": 0,
+  "coverage": 0.0,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "** How have you previously",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "** Describe a project where you",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "** Tell me about your experience with",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "** How do you approach collaboration when you",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "** What steps would you take to",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "** Explain how you would",
+    "cite": "",
+    "verified": false
+   }
+  ],
+  "posting": "02_ml_engineer",
+  "arm": "grounded",
+  "raw": "**1.** How have you previously **\u201cOwned the candidate generation stage of our search ranking pipeline, serving roughly 40\u202fmillion queries per day\u201d**?  \n- **Grounded in:** \u201cOwn the candidate generation stage of our search ranking pipeline, serving roughly 40 million queries per day\u201d  \n- **Strong answer includes:** Specific end\u2011to\u2011end ownership (design, implementation, monitoring, incident response); metrics used to track throughput, latency, and relevance at that scale; techniques for scaling (sharding, caching, load balancing); examples of improvements made and how impact was measured.  \n- **Weak answer sounds like:** \u201cI like owning components and have worked on search pipelines before.\u201d  \n\n**2.** Describe a project where you **\u201cTrain and evaluate learning\u2011to\u2011rank models using PyTorch, and ship them behind feature flags with online A/B tests.\u201d**  \n- **Grounded in:** \u201cTrain and evaluate learning-to-rank models using PyTorch, and ship them behind feature flags with online A/B tests\u201d  \n- **Strong answer includes:** The LTR formulation you used, model architecture in PyTorch, training pipeline (data preparation, loss functions, validation), the feature\u2011flag system employed, design of the A/B test (control/variant, traffic allocation, statistical power), and the business metrics that drove the decision.  \n- **Weak answer sounds like:** \u201cI have used PyTorch and I\u2019ve done A/B tests before.\u201d  \n\n**3.** Tell me about your experience with **\u201cExperience with feature stores and the training/serving skew problems they solve.\u201d**  \n- **Grounded in:** \u201cExperience with feature stores and the training/serving skew problems they solve\u201d  \n- **Strong answer includes:** The specific feature\u2011store platform used, how you defined and versioned features, concrete steps taken to detect and eliminate training\u2011serving skew (e.g., consistent preprocessing, snapshotting, monitoring), and measurable outcomes such as reduced prediction drift or improved model quality.  \n- **Weak answer sounds like:** \u201cI know what a feature store is and I\u2019ve heard about skew.\u201d  \n\n**4.** How do you approach collaboration when you **\u201cPartner with the Search Relevance team on query understanding.\u201d**  \n- **Grounded in:** \u201cPartner with the Search Relevance team on query understanding\u201d  \n- **Strong answer includes:** Regular communication rituals (e.g., joint grooming, shared dashboards), concrete examples of cross\u2011team work (e.g., defining query intent features, co\u2011designing relevance metrics), handling conflicting priorities, and the impact of that partnership on search quality.  \n- **Weak answer sounds like:** \u201cI\u2019m good at teamwork and I would talk to them.\u201d  \n\n**5.** What steps would you take to **\u201cReduce p99 inference latency, which currently sits above our 120\u202fms budget.\u201d**  \n- **Grounded in:** \u201cReduce p99 inference latency, which currently sits above our 120ms budget\u201d  \n- **Strong answer includes:** Profiling methodology (e.g., tracing, latency histograms), optimization techniques (model quantization, pruning, operator fusion, batching, caching), infrastructure tweaks (GPU/CPU selection, serving framework tuning), and a plan for validating that the latency target is met without sacrificing model quality.  \n- **Weak answer sounds like:** \u201cI would try to make the model faster.\u201d  \n\n**6.** Explain how you would **\u201cBuild offline evaluation sets that correlate with online engagement metrics.\u201d**  \n- **Grounded in:** \u201cBuild offline evaluation sets that correlate with online engagement metrics\u201d  \n- **Strong answer includes:** Process for constructing representative offline datasets (sampling, labeling, session reconstruction), selection of proxy metrics (NDCG, MAP, click\u2011through rate), statistical methods to measure correlation with live engagement (e.g., Pearson/Spearman, A/B lift), and how you would iterate on the offline set to improve predictive power.  \n- **Weak answer sounds like:** \u201cI would just create some test data and hope it matches the online results.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 5,
+  "precision": 0.8333333333333334,
+  "grounded_rate": 0.8333333333333334,
+  "requirements": 11,
+  "requirements_covered": 5,
+  "coverage": 0.45454545454545453,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you designed and operated a candidate\u2011generation system that handles tens of millions of daily queries while maintaining high availability?",
+    "cite": "Own the candidate generation stage of our search ranking pipeline, serving roughly 40 million queries per day",
+    "verified": true
+   },
+   {
+    "question": "Walk us through a recent learning\u2011to\u2011rank project where you trained a model in PyTorch, evaluated it, and shipped it behind a feature flag for an online A/B test. What were the key steps and challenges?",
+    "cite": "Train and evaluate learning-to-rank models using PyTorch, and ship them behind feature flags with online A/B tests",
+    "verified": true
+   },
+   {
+    "question": "Our current p99 inference latency is above the 120 ms budget. What systematic approach would you take to diagnose and reduce this latency?",
+    "cite": "Reduce p99 inference latency, which currently sits above our 120 ms budget",
+    "verified": false
+   },
+   {
+    "question": "How do you construct offline evaluation sets that reliably predict online engagement metrics for a ranking system?",
+    "cite": "Build offline evaluation sets that correlate with online engagement metrics",
+    "verified": true
+   },
+   {
+    "question": "Describe a situation where you dealt with training/serving skew using a feature store. What problem did you encounter and how did you solve it?",
+    "cite": "Experience with feature stores and the training/serving skew problems they solve",
+    "verified": true
+   },
+   {
+    "question": "When faced with a trade\u2011off between improving model quality and increasing serving cost, how do you decide the optimal balance?",
+    "cite": "Ability to reason about tradeoffs between model quality and serving cost",
+    "verified": true
+   }
+  ],
+  "posting": "02_ml_engineer",
+  "arm": "naive",
+  "raw": "**1. How have you designed and operated a candidate\u2011generation system that handles tens of millions of daily queries while maintaining high availability?**  \n- Grounded in: \u201cOwn the candidate generation stage of our search ranking pipeline, serving roughly 40\u202fmillion queries per day\u201d  \n- Strong answer includes: a concrete example (e.g., micro\u2011service architecture, sharding strategy, load\u2011balancing, autoscaling on Kubernetes), metrics on latency, error rate, and throughput, discussion of monitoring/alerting (Prometheus, SLOs), and how failures were mitigated (circuit breakers, fallback candidates).  \n- Weak answer sounds like: \u201cI\u2019ve worked on large\u2011scale systems before and made sure they were fast enough.\u201d  \n\n---\n\n**2. Walk us through a recent learning\u2011to\u2011rank project where you trained a model in PyTorch, evaluated it, and shipped it behind a feature flag for an online A/B test. What were the key steps and challenges?**  \n- Grounded in: \u201cTrain and evaluate learning-to-rank models using PyTorch, and ship them behind feature flags with online A/B tests\u201d  \n- Strong answer includes: description of data pipeline (feature extraction, click\u2011through labels), model architecture (e.g., ListNet, LambdaMART implemented in PyTorch), training regime (distributed GPU training, hyper\u2011parameter search), validation metrics, the feature\u2011flagging framework used (LaunchDarkly, internal system), experiment design (randomization, sample size calculation), and interpretation of results (statistical significance, lift in NDCG).  \n- Weak answer sounds like: \u201cI trained a model in PyTorch and used a flag to turn it on for users.\u201d  \n\n---\n\n**3. Our current p99 inference latency is above the 120\u202fms budget. What systematic approach would you take to diagnose and reduce this latency?**  \n- Grounded in: \u201cReduce p99 inference latency, which currently sits above our 120\u202fms budget\u201d  \n- Strong answer includes: a step\u2011by\u2011step profiling plan (e.g., using Py\u2011Torch Profiler, TensorRT, or custom tracing), identification of hot spots (model size, data loading, GPU kernel inefficiencies), techniques such as model quantization, pruning, batching, kernel fusion, caching of embeddings, and hardware\u2011level tweaks (GPU selection, inference server like Triton). Also mentions measuring impact on p99 after each change and ensuring no quality regression.  \n- Weak answer sounds like: \u201cI would just make the model smaller so it runs faster.\u201d  \n\n---\n\n**4. How do you construct offline evaluation sets that reliably predict online engagement metrics for a ranking system?**  \n- Grounded in: \u201cBuild offline evaluation sets that correlate with online engagement metrics\u201d  \n- Strong answer includes: methodology for sampling queries and clicks, use of relevance judgments or implicit feedback, creation of session\u2011level metrics (e.g., NDCG@k, MAP) that have been validated against online A/B results, techniques to avoid leakage (time\u2011based splits), and a feedback loop where offline\u2011to\u2011online correlation is continuously monitored and the dataset is refreshed.  \n- Weak answer sounds like: \u201cI would just take a random set of queries and see how the model does.\u201d  \n\n---\n\n**5. Describe a situation where you dealt with training/serving skew using a feature store. What problem did you encounter and how did you solve it?**  \n- Grounded in: \u201cExperience with feature stores and the training/serving skew problems they solve\u201d  \n- Strong answer includes: explanation of the skew (e.g., missing or transformed features at serving time), the feature store used (Feast, Tecton, internal), steps taken to enforce schema consistency, versioned feature pipelines, back\u2011filling missing values, and validation checks (unit tests, canary deployments) that caught the issue before it impacted users. Quantifies impact (e.g., recovered X\u202f% of click\u2011through loss).  \n- Weak answer sounds like: \u201cI know feature stores help with that, so I just made sure the features were the same.\u201d  \n\n---\n\n**6. When faced with a trade\u2011off between improving model quality and increasing serving cost, how do you decide the optimal balance?**  \n- Grounded in: \u201cAbility to reason about tradeoffs between model quality and serving cost\u201d  \n- Strong answer includes: a decision framework (cost\u2011benefit analysis, ROI calculation, latency budget, CPU/GPU cost modeling), use of metrics such as incremental revenue per additional millisecond, experiments that isolate quality gains vs. cost, and a concrete example where a simpler model was chosen because the marginal quality gain did not justify the extra infrastructure expense. Mentions stakeholder communication and documentation of the trade\u2011off.  \n- Weak answer sounds like: \u201cI would just pick the best model regardless of cost.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 0,
+  "precision": 0.0,
+  "grounded_rate": 0.0,
+  "requirements": 8,
+  "requirements_covered": 0,
+  "coverage": 0.0,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you designed and implemented idempotent APIs in Go to ensure safe payment authorization, capture, and refund flows?",
+    "cite": "Design and build **idempotent APIs in Go** that handle payment authorization, capture and refund flows",
+    "verified": false
+   },
+   {
+    "question": "Can you describe a production system you built that used event\u2011driven architectures with Kafka, and how you handled message ordering, retries, and schema evolution?",
+    "cite": "Experience with **event-driven architectures using Kafka**",
+    "verified": false
+   },
+   {
+    "question": "Tell me about a time you led a design review and mentored junior engineers. How did you balance technical depth with teaching?",
+    "cite": "**Lead design reviews and mentor two junior engineers**",
+    "verified": false
+   },
+   {
+    "question": "What is your process for writing runbooks and handling a weekly on\u2011call rotation, especially when an incident occurs?",
+    "cite": "**Write runbooks and participate in a weekly on\u2011call rotation**",
+    "verified": false
+   },
+   {
+    "question": "In a payments system where \u201c",
+    "cite": "**Correctness and auditability matter more than velocity here**.",
+    "verified": false
+   },
+   {
+    "question": "Describe a situation where you had to maintain strict uptime commitments for a critical service. What monitoring, alerting, and resilience techniques did you employ?",
+    "cite": "**Track record of operating services with strict uptime commitments**",
+    "verified": false
+   }
+  ],
+  "posting": "03_backend_engineer",
+  "arm": "grounded",
+  "raw": "**1. How have you designed and implemented idempotent APIs in Go to ensure safe payment authorization, capture, and refund flows?**  \n- Grounded in: \u201cDesign and build **idempotent APIs in Go** that handle payment authorization, capture and refund flows\u201d  \n- Strong answer includes: a clear definition of idempotency, specific Go patterns or libraries used (e.g., middleware, request IDs, database constraints), handling of duplicate requests, testing strategy, and measurable impact on reliability.  \n- Weak answer sounds like: \u201cI just make the endpoints and hope they work; I haven\u2019t thought much about idempotency.\u201d  \n\n**2. Can you describe a production system you built that used event\u2011driven architectures with Kafka, and how you handled message ordering, retries, and schema evolution?**  \n- Grounded in: \u201cExperience with **event-driven architectures using Kafka**\u201d  \n- Strong answer includes: architecture diagram, topic design, partition strategy for ordering, consumer group handling, exactly\u2011once semantics, dead\u2011letter queues, schema registry usage, and lessons learned.  \n- Weak answer sounds like: \u201cI have used Kafka before, but I don\u2019t know the details.\u201d  \n\n**3. Tell me about a time you led a design review and mentored junior engineers. How did you balance technical depth with teaching?**  \n- Grounded in: \u201c**Lead design reviews and mentor two junior engineers**\u201d  \n- Strong answer includes: preparation steps, facilitation techniques, specific feedback given, mentorship actions (pair programming, code reviews, growth plans), and outcomes for both the design and the engineers\u2019 skill development.  \n- Weak answer sounds like: \u201cI usually just tell them what to do; I don\u2019t spend much time on mentoring.\u201d  \n\n**4. What is your process for writing runbooks and handling a weekly on\u2011call rotation, especially when an incident occurs?**  \n- Grounded in: \u201c**Write runbooks and participate in a weekly on\u2011call rotation**\u201d  \n- Strong answer includes: runbook structure (triage, escalation, rollback steps), version control, testing of runbooks, on\u2011call hand\u2011off practices, communication during incidents, and post\u2011mortem follow\u2011up.  \n- Weak answer sounds like: \u201cI just write a quick checklist and hope the on\u2011call person figures it out.\u201d  \n\n**5. In a payments system where \u201c**Correctness and auditability matter more than velocity here**,\u201d how do you prioritize code quality and traceability without sacrificing delivery speed?**  \n- Grounded in: \u201c**Correctness and auditability matter more than velocity here**.\u201d  \n- Strong answer includes: use of formal verification, extensive unit/integration tests, immutable logs, audit trails, code review rigor, feature flagging, and metrics that demonstrate compliance.  \n- Weak answer sounds like: \u201cI just push code fast and fix bugs later.\u201d  \n\n**6. Describe a situation where you had to maintain strict uptime commitments for a critical service. What monitoring, alerting, and resilience techniques did you employ?**  \n- Grounded in: \u201c**Track record of operating services with strict uptime commitments**\u201d  \n- Strong answer includes: SLAs/SLOs defined, health\u2011check endpoints, automated roll\u2011backs, circuit breakers, redundancy (multi\u2011AZ, canary releases), observability stack (metrics, logs, tracing), and concrete uptime statistics.  \n- Weak answer sounds like: \u201cI try to keep the service up, but I don\u2019t have a formal process.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 4,
+  "precision": 0.6666666666666666,
+  "grounded_rate": 0.6666666666666666,
+  "requirements": 8,
+  "requirements_covered": 4,
+  "coverage": 0.5,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How do you design an API to be idempotent, and why is idempotency critical for payment authorization flows?",
+    "cite": "Design and build idempotent APIs in Go that handle payment authorization, capture and refund flows",
+    "verified": true
+   },
+   {
+    "question": "Walk us through how you would implement the daily settlement reconciliation job against external payment processors.",
+    "cite": "Own the reconciliation process against our payment processors, including the daily settlement job",
+    "verified": true
+   },
+   {
+    "question": "What key elements do you include in a runbook for an on\u2011call engineer handling payment service incidents?",
+    "cite": "Write runbooks and participate in a weekly on\u2011call rotation",
+    "verified": false
+   },
+   {
+    "question": "Describe a time you led a design review and mentored junior engineers on a complex backend feature. What was your approach and the outcome?",
+    "cite": "Lead design reviews and mentor two junior engineers",
+    "verified": true
+   },
+   {
+    "question": "Explain how you manage database transaction isolation levels and locking to guarantee correctness in a high\u2011throughput payment system.",
+    "cite": "Deep understanding of database transactions, isolation levels and locking",
+    "verified": true
+   },
+   {
+    "question": "How have you used event\u2011driven architectures with Kafka to achieve reliability and scalability in a regulated domain?",
+    "cite": "Experience with event\u2011driven architectures using Kafka",
+    "verified": false
+   }
+  ],
+  "posting": "03_backend_engineer",
+  "arm": "naive",
+  "raw": "**1. How do you design an API to be idempotent, and why is idempotency critical for payment authorization flows?**  \n- Grounded in: \u201cDesign and build idempotent APIs in Go that handle payment authorization, capture and refund flows\u201d  \n- Strong answer includes: a clear definition of idempotency, discussion of using request IDs or tokens, safe retry semantics, handling of duplicate requests at the service and database layers, examples of Go implementations (e.g., middleware, hash\u2011based deduplication), and the business impact of preventing double charges or refunds.  \n- Weak answer sounds like: \u201cI just make the endpoint return the same result if called twice. It\u2019s just a matter of checking the input again.\u201d  \n\n---\n\n**2. Walk us through how you would implement the daily settlement reconciliation job against external payment processors.**  \n- Grounded in: \u201cOwn the reconciliation process against our payment processors, including the daily settlement job\u201d  \n- Strong answer includes: description of pulling transaction logs from processors, matching them to internal records using deterministic keys, handling mismatches (retries, alerts), ensuring atomicity with database transactions, performance considerations for large volumes, and monitoring/reporting of reconciliation health.  \n- Weak answer sounds like: \u201cI would just run a script that compares two tables and fix any differences manually.\u201d  \n\n---\n\n**3. What key elements do you include in a runbook for an on\u2011call engineer handling payment service incidents?**  \n- Grounded in: \u201cWrite runbooks and participate in a weekly on\u2011call rotation\u201d  \n- Strong answer includes: step\u2011by\u2011step troubleshooting flow, escalation paths, required logs/metrics, safe rollback procedures, verification steps after a fix, contact information for external processors, and a clear definition of incident severity levels.  \n- Weak answer sounds like: \u201cI\u2019d write a short list of commands and tell the on\u2011call person to call me if something goes wrong.\u201d  \n\n---\n\n**4. Describe a time you led a design review and mentored junior engineers on a complex backend feature. What was your approach and the outcome?**  \n- Grounded in: \u201cLead design reviews and mentor two junior engineers\u201d  \n- Strong answer includes: preparation of design docs, facilitation techniques (e.g., constructive criticism, encouraging questions), specific mentorship actions (pair programming, code reviews, knowledge\u2011sharing sessions), measurable results (improved code quality, faster delivery, junior growth).  \n- Weak answer sounds like: \u201cI just told them what to do and checked the code after they finished.\u201d  \n\n---\n\n**5. Explain how you manage database transaction isolation levels and locking to guarantee correctness in a high\u2011throughput payment system.**  \n- Grounded in: \u201cDeep understanding of database transactions, isolation levels and locking\u201d  \n- Strong answer includes: explanation of ACID properties, trade\u2011offs between READ COMMITTED, REPEATABLE READ, SERIALIZABLE, use of row\u2011level locking vs. optimistic concurrency, strategies to avoid deadlocks (ordering, retry logic), and concrete examples of how these choices prevented anomalies in a payments context.  \n- Weak answer sounds like: \u201cI just use the default isolation level and hope it works.\u201d  \n\n---\n\n**6. How have you used event\u2011driven architectures with Kafka to achieve reliability and scalability in a regulated domain?**  \n- Grounded in: \u201cExperience with event\u2011driven architectures using Kafka\u201d  \n- Strong answer includes: design of topic schemas, partitioning strategy for ordering guarantees, exactly\u2011once semantics, handling of schema evolution, consumer group coordination, replayability for audit, and compliance considerations (e.g., data retention, encryption).  \n- Weak answer sounds like: \u201cI\u2019ve produced and consumed messages from Kafka, that\u2019s about it.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 5,
+  "coverage": 0.625,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How do you approach pulling your own numbers using SQL and experimentation frameworks?",
+    "cite": "Comfort with SQL and experimentation frameworks; you should be able to pull your own numbers",
+    "verified": true
+   },
+   {
+    "question": "What steps would you take to define and track an activation metric for a B2B SaaS product?",
+    "cite": "Define and track the activation metric, and be accountable for moving it",
+    "verified": true
+   },
+   {
+    "question": "Can you describe a time when you ran discovery interviews with new users and turned the insights into a prioritized roadmap?",
+    "cite": "Run discovery interviews with new users and translate what you hear into a prioritized roadmap",
+    "verified": true
+   },
+   {
+    "question": "How have you communicated experiment results and trade\u2011offs to an executive team in the past?",
+    "cite": "Communicate results and tradeoffs to the executive team",
+    "verified": true
+   },
+   {
+    "question": "Given that \u201cActivation is our biggest leak. Fewer than a third of signups reach the point where they see value,\u201d how would you structure an end\u2011to\u2011end plan to improve that rate?",
+    "cite": "Activation is our biggest leak. Fewer than a third of signups reach the point where they see value. You will own that problem end to end.",
+    "verified": true
+   },
+   {
+    "question": "If you are required to \u201cship experiments weekly,\u201d how would you prioritize work with design and engineering while maintaining quality?",
+    "cite": "Work with design and engineering to ship experiments weekly",
+    "verified": true
+   }
+  ],
+  "posting": "04_product_manager",
+  "arm": "grounded",
+  "raw": "**1. How do you approach pulling your own numbers using SQL and experimentation frameworks?**  \n- Grounded in: \u201cComfort with SQL and experimentation frameworks; you should be able to pull your own numbers\u201d  \n- Strong answer includes: specific examples of SQL queries you\u2019ve written (joins, aggregations, CTEs), the experimentation platform you used (e.g., Optimizely, LaunchDarkly, internal A/B test framework), how you validated data quality, and how you turned raw results into actionable insights.  \n- Weak answer sounds like: \u201cI\u2019m comfortable with SQL and can run experiments; I usually ask engineers for help.\u201d\n\n**2. What steps would you take to define and track an activation metric for a B2B SaaS product?**  \n- Grounded in: \u201cDefine and track the activation metric, and be accountable for moving it\u201d  \n- Strong answer includes: a clear definition of activation (e.g., first meaningful action), selection of leading vs. lagging indicators, instrumentation plan, dashboard creation, setting targets, and a feedback loop for iteration.  \n- Weak answer sounds like: \u201cI would pick a metric and watch it; I\u2019d just report the numbers.\u201d\n\n**3. Can you describe a time when you ran discovery interviews with new users and turned the insights into a prioritized roadmap?**  \n- Grounded in: \u201cRun discovery interviews with new users and translate what you hear into a prioritized roadmap\u201d  \n- Strong answer includes: recruitment of interview participants, interview script, synthesis method (affinity mapping, JTBD), how you weighted findings, criteria used for prioritization (impact, effort, alignment), and the resulting roadmap changes.  \n- Weak answer sounds like: \u201cI\u2019ve done user interviews before and then made a list of features.\u201d\n\n**4. How have you communicated experiment results and trade\u2011offs to an executive team in the past?**  \n- Grounded in: \u201cCommunicate results and tradeoffs to the executive team\u201d  \n- Strong answer includes: the format of communication (written memos as specified), key elements (hypothesis, methodology, statistical significance, business impact, trade\u2011off analysis), tailoring the message to senior leadership, and handling follow\u2011up questions.  \n- Weak answer sounds like: \u201cI would send them a slide deck with the numbers.\u201d\n\n**5. Given that \u201cActivation is our biggest leak. Fewer than a third of signups reach the point where they see value,\u201d how would you structure an end\u2011to\u2011end plan to improve that rate?**  \n- Grounded in: \u201cActivation is our biggest leak. Fewer than a third of signups reach the point where they see value. You will own that problem end to end.\u201d  \n- Strong answer includes: diagnosing the funnel with data, hypothesis generation, rapid experimentation cadence, cross\u2011functional collaboration, success metrics, and a timeline for iteration.  \n- Weak answer sounds like: \u201cI\u2019d try a few things and see what works.\u201d\n\n**6. If you are required to \u201cship experiments weekly,\u201d how would you prioritize work with design and engineering while maintaining quality?**  \n- Grounded in: \u201cWork with design and engineering to ship experiments weekly\u201d  \n- Strong answer includes: a lightweight experiment design process, clear acceptance criteria, sprint planning tactics, risk\u2011based prioritization, rapid prototyping, QA checkpoints, and post\u2011launch monitoring.  \n- Weak answer sounds like: \u201cI\u2019d just ask the team to build something every week.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 6,
+  "coverage": 0.75,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How would you go about defining an activation metric for a new B2B SaaS product and ensuring it truly reflects user value?",
+    "cite": "Define and track the activation metric, and be accountable for moving it",
+    "verified": true
+   },
+   {
+    "question": "Walk us through a discovery interview you\u2019ve conducted with new users. How did you translate the insights into a prioritized roadmap?",
+    "cite": "Run discovery interviews with new users and translate what you hear into a prioritized roadmap",
+    "verified": true
+   },
+   {
+    "question": "Describe your process for designing, launching, and evaluating weekly experiments aimed at improving activation.",
+    "cite": "Work with design and engineering to ship experiments weekly",
+    "verified": true
+   },
+   {
+    "question": "How do you communicate experiment results and trade\u2011offs to senior leadership, especially when you need to advocate for a pivot?",
+    "cite": "Communicate results and tradeoffs to the executive team",
+    "verified": true
+   },
+   {
+    "question": "Tell us about a time you used SQL (or a similar querying tool) to uncover a hidden problem affecting activation. What did you discover and how did you act on it?",
+    "cite": "Comfort with SQL and experimentation frameworks; you should be able to pull your own numbers",
+    "verified": true
+   },
+   {
+    "question": "What does a \u201cstructured discovery process\u201d look like to you, and how have you applied it in a B2B SaaS context?",
+    "cite": "Experience running a structured discovery process",
+    "verified": true
+   }
+  ],
+  "posting": "04_product_manager",
+  "arm": "naive",
+  "raw": "**1. How would you go about defining an activation metric for a new B2B SaaS product and ensuring it truly reflects user value?**  \n- Grounded in: \u201cDefine and track the activation metric, and be accountable for moving it\u201d  \n- Strong answer includes: a step\u2011by\u2011step framework (identifying core user actions, tying them to business outcomes, setting a measurable threshold, validating with data and stakeholder input), discussion of leading vs. lagging indicators, and a plan for continuous monitoring and iteration.  \n- Weak answer sounds like: \u201cI\u2019d just pick a number like sign\u2011ups or log\u2011ins and try to improve it.\u201d  \n\n**2. Walk us through a discovery interview you\u2019ve conducted with new users. How did you translate the insights into a prioritized roadmap?**  \n- Grounded in: \u201cRun discovery interviews with new users and translate what you hear into a prioritized roadmap\u201d  \n- Strong answer includes: preparation (recruiting, interview guide), probing techniques, synthesis methods (affinity mapping, problem statements), criteria used for prioritization (impact, effort, alignment with activation), and an example of how a specific insight shifted the roadmap.  \n- Weak answer sounds like: \u201cI ask users what they like and then add the most requested feature to the backlog.\u201d  \n\n**3. Describe your process for designing, launching, and evaluating weekly experiments aimed at improving activation.**  \n- Grounded in: \u201cWork with design and engineering to ship experiments weekly\u201d  \n- Strong answer includes: hypothesis formulation, experiment design (A/B vs. multivariate), success metrics, collaboration workflow (specs, design hand\u2011off, engineering sprint planning), data collection, statistical analysis, and decision\u2011making loop for iteration.  \n- Weak answer sounds like: \u201cI just push a new feature every week and see if numbers go up.\u201d  \n\n**4. How do you communicate experiment results and trade\u2011offs to senior leadership, especially when you need to advocate for a pivot?**  \n- Grounded in: \u201cCommunicate results and tradeoffs to the executive team\u201d  \n- Strong answer includes: use of concise, data\u2011driven memos (as the company prefers), clear articulation of outcomes, cost/benefit analysis, framing of recommendations, handling pushback, and examples of influencing decisions.  \n- Weak answer sounds like: \u201cI put the numbers in a PowerPoint and hope they understand.\u201d  \n\n**5. Tell us about a time you used SQL (or a similar querying tool) to uncover a hidden problem affecting activation. What did you discover and how did you act on it?**  \n- Grounded in: \u201cComfort with SQL and experimentation frameworks; you should be able to pull your own numbers\u201d  \n- Strong answer includes: specific query logic, data sources, the insight uncovered (e.g., a drop\u2011off point, segment\u2011specific issue), the hypothesis generated, the experiment or product change launched, and the measurable impact on activation.  \n- Weak answer sounds like: \u201cI usually rely on dashboards; I haven\u2019t written many queries myself.\u201d  \n\n**6. What does a \u201cstructured discovery process\u201d look like to you, and how have you applied it in a B2B SaaS context?**  \n- Grounded in: \u201cExperience running a structured discovery process\u201d  \n- Strong answer includes: a repeatable framework (e.g., problem framing, user segmentation, interview cadence, hypothesis tracking, validation criteria), tools used (journey maps, opportunity solution trees), how the process integrates with product planning, and concrete results (e.g., reduced time to insight, higher activation).  \n- Weak answer sounds like: \u201cI just talk to a few customers and make decisions on the fly.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 6,
+  "coverage": 0.75,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you previously maintained and extended a Figma component library that is used across multiple squads?",
+    "cite": "Maintain and extend our Figma component library, used by every squad",
+    "verified": true
+   },
+   {
+    "question": "Can you walk us through a project where you partnered with engineering to achieve WCAG 2.1 AA compliance?",
+    "cite": "Partner with engineering on accessibility, including WCAG 2.1 AA compliance",
+    "verified": true
+   },
+   {
+    "question": "Describe a time you ran usability sessions with clinical staff and how you synthesized the findings into design decisions.",
+    "cite": "Run usability sessions with clinical staff and synthesize findings",
+    "verified": true
+   },
+   {
+    "question": "Tell us about a project where you designed a scheduling workflow for clinic staff who were \u201coften working under time pressure with interruptions.\u201d How did you address those constraints?",
+    "cite": "Design the scheduling workflow used by clinic staff, who are often working under time pressure with interruptions",
+    "verified": true
+   },
+   {
+    "question": "In your portfolio you highlight a \u201cgenuinely constrained problem.\u201d What was the constraint, and what design approach did you take to solve it?",
+    "cite": "Portfolio showing how you handled a genuinely constrained problem",
+    "verified": true
+   },
+   {
+    "question": "Share an example of how you have worked with a design system at scale. What challenges did you encounter and how did you overcome them?",
+    "cite": "Experience with design systems at scale",
+    "verified": true
+   }
+  ],
+  "posting": "05_ux_designer",
+  "arm": "grounded",
+  "raw": "**1. How have you previously maintained and extended a Figma component library that is used across multiple squads?**  \n- Grounded in: \"Maintain and extend our Figma component library, used by every squad\"  \n- Strong answer includes: specific processes for component versioning, naming conventions, documentation, cross\u2011team communication, tools or plugins used, examples of scaling the library without breaking existing designs, and metrics showing adoption or reduced design debt.  \n- Weak answer sounds like: \u201cI\u2019ve worked with Figma before and kept components organized.\u201d  \n\n**2. Can you walk us through a project where you partnered with engineering to achieve WCAG 2.1 AA compliance?**  \n- Grounded in: \"Partner with engineering on accessibility, including WCAG 2.1 AA compliance\"  \n- Strong answer includes: the accessibility audit method, specific WCAG 2.1 AA criteria addressed (e.g., contrast, keyboard navigation, ARIA), collaboration workflow with engineers (e.g., design hand\u2011off, code reviews), tools used (e.g., Axe, Lighthouse), and measurable outcomes such as compliance reports or user testing results.  \n- Weak answer sounds like: \u201cI know what WCAG is and I try to make things accessible.\u201d  \n\n**3. Describe a time you ran usability sessions with clinical staff and how you synthesized the findings into design decisions.**  \n- Grounded in: \"Run usability sessions with clinical staff and synthesize findings\"  \n- Strong answer includes: recruitment of clinical participants, session structure (tasks, timing), data collection methods (notes, video, think\u2011aloud), synthesis techniques (affinity mapping, severity rating), how insights directly influenced design iterations, and any follow\u2011up validation.  \n- Weak answer sounds like: \u201cI\u2019ve done usability testing before and made changes based on feedback.\u201d  \n\n**4. Tell us about a project where you designed a scheduling workflow for clinic staff who were \u201coften working under time pressure with interruptions.\u201d How did you address those constraints?**  \n- Grounded in: \"Design the scheduling workflow used by clinic staff, who are often working under time pressure with interruptions\"  \n- Strong answer includes: understanding of the clinical environment, prioritization of core tasks, use of progressive disclosure, error\u2011prevention strategies, rapid\u2011entry UI patterns, validation with real\u2011world time\u2011pressure simulations, and measurable improvements (e.g., reduced task time, error rate).  \n- Weak answer sounds like: \u201cI made the workflow simple and fast.\u201d  \n\n**5. In your portfolio you highlight a \u201cgenuinely constrained problem.\u201d What was the constraint, and what design approach did you take to solve it?**  \n- Grounded in: \"Portfolio showing how you handled a genuinely constrained problem\"  \n- Strong answer includes: clear definition of the constraint (technical, regulatory, time, resources, user context), the research performed to understand its impact, the design trade\u2011offs considered, the solution implemented, and evidence of success (metrics, user feedback).  \n- Weak answer sounds like: \u201cI had limited time, so I did a quick design.\u201d  \n\n**6. Share an example of how you have worked with a design system at scale. What challenges did you encounter and how did you overcome them?**  \n- Grounded in: \"Experience with design systems at scale\"  \n- Strong answer includes: size of the system (number of components, teams), governance model, version control, contribution workflow, handling breaking changes, performance considerations, and outcomes such as consistency improvements or reduced design\u2011to\u2011development hand\u2011off time.  \n- Weak answer sounds like: \u201cI\u2019ve used design systems before and they were fine.\u201d  "
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 6,
+  "coverage": 0.75,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How do you approach maintaining and extending a shared Figma component library to keep it useful for multiple engineering squads?",
+    "cite": "Maintain and extend our Figma component library, used by every squad",
+    "verified": true
+   },
+   {
+    "question": "Can you walk us through a design you created for a high\u2011pressure, interruption\u2011prone workflow, and how you ensured it stayed usable under those conditions?",
+    "cite": "Design the scheduling workflow used by clinic staff, who are often working under time pressure with interruptions",
+    "verified": true
+   },
+   {
+    "question": "What is your process for planning and conducting usability sessions with clinical staff, and how do you synthesize the findings into actionable design improvements?",
+    "cite": "Run usability sessions with clinical staff and synthesize findings",
+    "verified": true
+   },
+   {
+    "question": "Describe a time you partnered with engineering to achieve WCAG 2.1 AA compliance. What challenges did you encounter and how did you resolve them?",
+    "cite": "Partner with engineering on accessibility, including WCAG 2.1 AA compliance",
+    "verified": true
+   },
+   {
+    "question": "In your portfolio, which project best demonstrates how you solved a genuinely constrained problem, and what constraints had the biggest impact on your design decisions?",
+    "cite": "Portfolio showing how you handled a genuinely constrained problem",
+    "verified": true
+   },
+   {
+    "question": "How has your experience designing complex workflow software (as opposed to marketing sites) prepared you for building a clinician\u2011facing scheduling system?",
+    "cite": "4+ years designing complex workflow software, not marketing sites",
+    "verified": true
+   }
+  ],
+  "posting": "05_ux_designer",
+  "arm": "naive",
+  "raw": "**1. How do you approach maintaining and extending a shared Figma component library to keep it useful for multiple engineering squads?**  \n- Grounded in: \u201cMaintain and extend our Figma component library, used by every squad\u201d  \n- Strong answer includes: a clear process for auditing existing components, gathering squad feedback, establishing version\u2011control conventions, documenting usage guidelines, and balancing consistency with the need for new patterns; examples of tooling or plugins used; metrics that show improved hand\u2011off speed or reduced design debt.  \n- Weak answer sounds like: \u201cI just add new components when someone asks for them\u201d or \u201cI keep the library tidy but don\u2019t really coordinate with the squads.\u201d\n\n---\n\n**2. Can you walk us through a design you created for a high\u2011pressure, interruption\u2011prone workflow, and how you ensured it stayed usable under those conditions?**  \n- Grounded in: \u201cDesign the scheduling workflow used by clinic staff, who are often working under time pressure with interruptions\u201d  \n- Strong answer includes: description of the problem context, user research on pain points, design decisions that reduce cognitive load (e.g., progressive disclosure, clear visual hierarchy, quick\u2011action shortcuts), validation through testing, and measurable outcomes such as reduced task time or error rate.  \n- Weak answer sounds like: \u201cI make the screens look clean and simple\u201d without linking to the specific constraints of interruptions or time pressure.\n\n---\n\n**3. What is your process for planning and conducting usability sessions with clinical staff, and how do you synthesize the findings into actionable design improvements?**  \n- Grounded in: \u201cRun usability sessions with clinical staff and synthesize findings\u201d  \n- Strong answer includes: recruitment strategy for clinicians, setting realistic scenarios, moderation techniques that respect busy schedules, note\u2011taking or recording methods, systematic analysis (affinity mapping, severity rating), and concrete examples of how insights directly informed design iterations.  \n- Weak answer sounds like: \u201cI just watch people use the product and make notes\u201d with no mention of structure, analysis, or follow\u2011through.\n\n---\n\n**4. Describe a time you partnered with engineering to achieve WCAG\u202f2.1\u202fAA compliance. What challenges did you encounter and how did you resolve them?**  \n- Grounded in: \u201cPartner with engineering on accessibility, including WCAG 2.1 AA compliance\u201d  \n- Strong answer includes: collaboration workflow (e.g., design hand\u2011off, shared accessibility checklist), specific criteria tackled (color contrast, keyboard navigation, ARIA roles), tools used for testing, how trade\u2011offs were negotiated, and the final compliance outcome or audit results.  \n- Weak answer sounds like: \u201cI make sure the colors look good and the text is readable\u201d without referencing standards, collaboration, or concrete remediation steps.\n\n---\n\n**5. In your portfolio, which project best demonstrates how you solved a genuinely constrained problem, and what constraints had the biggest impact on your design decisions?**  \n- Grounded in: \u201cPortfolio showing how you handled a genuinely constrained problem\u201d  \n- Strong answer includes: clear articulation of constraints (technical, regulatory, time, resources, user environment), the design process used to work within them, trade\u2011off analysis, and the resulting solution with evidence of success (metrics, stakeholder feedback).  \n- Weak answer sounds like: \u201cMy portfolio has a lot of nice screens\u201d without explaining any constraints or decision\u2011making rationale.\n\n---\n\n**6. How has your experience designing complex workflow software (as opposed to marketing sites) prepared you for building a clinician\u2011facing scheduling system?**  \n- Grounded in: \u201c4+ years designing complex workflow software, not marketing sites\u201d  \n- Strong answer includes: examples of past workflow\u2011heavy products, discussion of information architecture, state management, error handling, and user onboarding in complex domains; how those experiences translate to healthcare scheduling challenges such as multi\u2011step processes, data integrity, and real\u2011time updates.  \n- Weak answer sounds like: \u201cI\u2019ve designed many apps and I\u2019m comfortable with any design\u201d without differentiating workflow complexity from marketing page design."
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 9,
+  "requirements_covered": 5,
+  "coverage": 0.5555555555555556,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you previously \u201cowned a Kubernetes platform, including cluster upgrades and capacity planning,\u201d and what processes did you put in place to ensure smooth upgrades and accurate capacity forecasts?",
+    "cite": "Own our Kubernetes platform, including cluster upgrades and capacity planning",
+    "verified": true
+   },
+   {
+    "question": "Describe a project where you \u201cimproved an observability stack (Prometheus, Grafana, OpenTelemetry)\u201d and the impact it had on system visibility and troubleshooting.",
+    "cite": "Improve our observability stack (Prometheus, Grafana, OpenTelemetry)",
+    "verified": true
+   },
+   {
+    "question": "Tell me about a time you \u201cled incident response and wrote blameless postmortems.\u201d What was your role during the incident and how did you ensure the postmortem drove actionable improvements?",
+    "cite": "Lead incident response and write blameless postmortems",
+    "verified": true
+   },
+   {
+    "question": "Give an example of how you \u201cbuilt and maintained Terraform modules that product teams consume,\u201d including how you handled versioning, testing, and hand\u2011off.",
+    "cite": "Build and maintain Terraform modules that product teams consume",
+    "verified": true
+   },
+   {
+    "question": "The posting notes a need to \u201creduce mean time to recovery, which is currently over 40 minutes.\u201d What concrete steps would you take to bring MTTR down, and how would you measure success?",
+    "cite": "Reduce mean time to recovery, which is currently over 40 minutes",
+    "verified": true
+   },
+   {
+    "question": "Our platform \u201cruns on Kubernetes across three regions.\u201d How would you address the challenges of multi\u2011region reliability, such as latency, data consistency, and regional failure isolation?",
+    "cite": "Our platform runs on Kubernetes across three regions.",
+    "verified": true
+   }
+  ],
+  "posting": "06_devops_sre",
+  "arm": "grounded",
+  "raw": "**1. How have you previously \u201cowned a Kubernetes platform, including cluster upgrades and capacity planning,\u201d and what processes did you put in place to ensure smooth upgrades and accurate capacity forecasts?**  \n- Grounded in: \u201cOwn our Kubernetes platform, including cluster upgrades and capacity planning\u201d  \n- Strong answer includes: specific examples of managing Kubernetes clusters at scale, a documented upgrade pipeline (e.g., canary upgrades, automated testing), tools used for capacity modeling (historical metrics, forecasting formulas), collaboration with product teams, and measurable outcomes (e.g., zero\u2011downtime upgrades, improved resource utilization).  \n- Weak answer sounds like: vague statements like \u201cI\u2019ve worked with Kubernetes and did upgrades when needed,\u201d without details on methodology or results.  \n\n**2. Describe a project where you \u201cimproved an observability stack (Prometheus, Grafana, OpenTelemetry)\u201d and the impact it had on system visibility and troubleshooting.**  \n- Grounded in: \u201cImprove our observability stack (Prometheus, Grafana, OpenTelemetry)\u201d  \n- Strong answer includes: concrete steps taken to instrument services, configure Prometheus scrape targets, build Grafana dashboards, integrate OpenTelemetry collectors, handling of alerts, and quantitative improvements (e.g., reduced time to detect anomalies by X%).  \n- Weak answer sounds like: \u201cI know those tools and have used them a little,\u201d with no concrete implementation or impact.  \n\n**3. Tell me about a time you \u201cled incident response and wrote blameless postmortems.\u201d What was your role during the incident and how did you ensure the postmortem drove actionable improvements?**  \n- Grounded in: \u201cLead incident response and write blameless postmortems\u201d  \n- Strong answer includes: taking charge of the incident commander role, coordinating communication, gathering logs, facilitating a post\u2011incident review that focuses on systems, not people, documenting root cause, and tracking remediation items to closure.  \n- Weak answer sounds like: \u201cI was on call and wrote a postmortem once,\u201d without describing leadership, blameless culture, or follow\u2011through.  \n\n**4. Give an example of how you \u201cbuilt and maintained Terraform modules that product teams consume,\u201d including how you handled versioning, testing, and hand\u2011off.**  \n- Grounded in: \u201cBuild and maintain Terraform modules that product teams consume\u201d  \n- Strong answer includes: design of reusable modules, use of CI pipelines for linting and unit tests (e.g., Terratest), semantic versioning strategy, documentation, and a feedback loop with product engineers that reduced provisioning errors.  \n- Weak answer sounds like: \u201cI have written some Terraform code for my team,\u201d lacking details on module reuse, testing, or collaboration.  \n\n**5. The posting notes a need to \u201creduce mean time to recovery, which is currently over 40 minutes.\u201d What concrete steps would you take to bring MTTR down, and how would you measure success?**  \n- Grounded in: \u201cReduce mean time to recovery, which is currently over 40 minutes\u201d  \n- Strong answer includes: analysis of current incident data, improving alerting granularity, automating common remediation (runbooks, self\u2011healing scripts), investing in faster diagnostics (e.g., richer telemetry), and defining a target MTTR with regular KPI tracking.  \n- Weak answer sounds like: \u201cI would try to fix things faster,\u201d without a structured plan or metrics.  \n\n**6. Our platform \u201cruns on Kubernetes across three regions.\u201d How would you address the challenges of multi\u2011region reliability, such as latency, data consistency, and regional failure isolation?**  \n- Grounded in: \u201cOur platform runs on Kubernetes across three regions.\u201d  \n- Strong answer includes: strategies like geo\u2011aware service routing, using regional clusters with federation or service mesh, implementing disaster\u2011recovery drills, latency monitoring, and ensuring stateful workloads use replicated storage with appropriate consistency models.  \n- Weak answer sounds like: \u201cI\u2019d just make sure the clusters are up,\u201d without addressing cross\u2011region specifics.  "
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 9,
+  "requirements_covered": 6,
+  "coverage": 0.6666666666666666,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you managed Kubernetes cluster upgrades in production without causing downtime?",
+    "cite": "Own our Kubernetes platform, including cluster upgrades and capacity planning",
+    "verified": true
+   },
+   {
+    "question": "Describe a specific initiative you led that reduced mean time to recovery (MTTR) for critical incidents.",
+    "cite": "Reduce mean time to recovery, which is currently over 40 minutes",
+    "verified": true
+   },
+   {
+    "question": "What is your approach to designing reusable Terraform modules for multiple product teams?",
+    "cite": "Build and maintain Terraform modules that product teams consume",
+    "verified": true
+   },
+   {
+    "question": "How have you improved an observability stack that includes Prometheus, Grafana, and OpenTelemetry?",
+    "cite": "Improve our observability stack (Prometheus, Grafana, OpenTelemetry)",
+    "verified": true
+   },
+   {
+    "question": "Walk us through a blameless post\u2011mortem you authored after leading an incident response.",
+    "cite": "Lead incident response and write blameless postmortems",
+    "verified": true
+   },
+   {
+    "question": "Which language\u2014Go or Python\u2014do you consider your strongest, and can you give an example of a production\u2011grade tool you built with it for reliability engineering?",
+    "cite": "Strong skills in at least one of Go or Python",
+    "verified": true
+   }
+  ],
+  "posting": "06_devops_sre",
+  "arm": "naive",
+  "raw": "**1. How have you managed Kubernetes cluster upgrades in production without causing downtime?**  \n- Grounded in: \u201cOwn our Kubernetes platform, including cluster upgrades and capacity planning\u201d  \n- Strong answer includes: a step\u2011by\u2011step process (e.g., canary upgrades, version skew policy, automated testing, rollback plan), tooling used (Argo CD, Flux, kubeadm, etc.), metrics tracked to verify health, and a concrete example with outcomes (e.g., \u201cupgraded 12 clusters from 1.22 \u2192 1.24 with <0.5\u202f% pod disruption\u201d).  \n- Weak answer sounds like: \u201cI just run `kubectl upgrade` and it works fine,\u201d or \u201cI let the cloud provider handle it.\u201d\n\n---\n\n**2. Describe a specific initiative you led that reduced mean time to recovery (MTTR) for critical incidents.**  \n- Grounded in: \u201cReduce mean time to recovery, which is currently over 40 minutes\u201d  \n- Strong answer includes: identification of bottlenecks (e.g., lack of runbooks, missing alerts), implemented solutions (automated remediation, on\u2011call tooling, improved alerting thresholds), quantitative results (e.g., MTTR dropped from 45\u202fmin to 12\u202fmin), and how success was measured and iterated.  \n- Weak answer sounds like: \u201cI just responded faster,\u201d or \u201cWe fixed the issue quicker this time.\u201d\n\n---\n\n**3. What is your approach to designing reusable Terraform modules for multiple product teams?**  \n- Grounded in: \u201cBuild and maintain Terraform modules that product teams consume\u201d  \n- Strong answer includes: principles such as modularity, versioning, documentation, testing (Terratest/Checkov), CI pipelines, handling of provider configurations, and a real\u2011world example of a module that was adopted across teams with measurable benefits (e.g., reduced provisioning time, fewer drift incidents).  \n- Weak answer sounds like: \u201cI write a Terraform file and hand it over,\u201d or \u201cI just copy\u2011paste code between repos.\u201d\n\n---\n\n**4. How have you improved an observability stack that includes Prometheus, Grafana, and OpenTelemetry?**  \n- Grounded in: \u201cImprove our observability stack (Prometheus, Grafana, OpenTelemetry)\u201d  \n- Strong answer includes: concrete enhancements (e.g., custom exporters, service\u2011level objectives, alerting rules, dashboard standardization, OpenTelemetry instrumentation strategy), challenges faced (high cardinality, storage costs), and measurable impact (e.g., faster detection, reduced alert noise).  \n- Weak answer sounds like: \u201cI added a few dashboards,\u201d or \u201cWe just turned on OpenTelemetry.\u201d\n\n---\n\n**5. Walk us through a blameless post\u2011mortem you authored after leading an incident response.**  \n- Grounded in: \u201cLead incident response and write blameless postmortems\u201d  \n- Strong answer includes: the incident timeline, root\u2011cause analysis methodology (e.g., Five Whys, fishbone), how blame was avoided, actionable remediation items, follow\u2011up tracking, and evidence of cultural or technical improvements resulting from the post\u2011mortem.  \n- Weak answer sounds like: \u201cI wrote a short summary and sent it out,\u201d or \u201cWe fixed the bug and moved on.\u201d\n\n---\n\n**6. Which language\u2014Go or Python\u2014do you consider your strongest, and can you give an example of a production\u2011grade tool you built with it for reliability engineering?**  \n- Grounded in: \u201cStrong skills in at least one of Go or Python\u201d  \n- Strong answer includes: choice justification (performance, ecosystem), description of a tool (e.g., a custom controller, health\u2011check service, automation script), design considerations (testing, CI/CD, logging, metrics), and the impact it had on reliability (e.g., reduced manual toil, improved detection).  \n- Weak answer sounds like: \u201cI know both languages a little,\u201d or \u201cI wrote a script once.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 5,
+  "coverage": 0.625,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you designed, built, and maintained batch pipelines in Airflow to reliably feed an analytics warehouse?",
+    "cite": "Build and maintain batch pipelines in Airflow that feed our analytics warehouse",
+    "verified": true
+   },
+   {
+    "question": "Describe your experience modeling data with dbt and how you keep documentation up\u2011to\u2011date for analyst consumers.",
+    "cite": "Model data using dbt and maintain documentation for analyst consumers",
+    "verified": true
+   },
+   {
+    "question": "Tell me about a time you implemented data\u2011quality checks and alerting to prevent silent failures from reaching business users.",
+    "cite": "Implement data quality checks and alerting so that silent failures stop reaching business users",
+    "verified": true
+   },
+   {
+    "question": "Give an example of how you collaborated with analysts to understand how data will actually be used.",
+    "cite": "Ability to work with analysts to understand how data will actually be used",
+    "verified": true
+   },
+   {
+    "question": "When migrating legacy pipelines from Redshift to Snowflake, how would you ensure downstream dashboards remain functional?",
+    "cite": "Migrate legacy pipelines from Redshift to Snowflake without breaking downstream dashboards",
+    "verified": true
+   },
+   {
+    "question": "Imagine a silent data\u2011pipeline failure occurs and a business user receives incorrect data before you are alerted. How would you respond to prevent recurrence?",
+    "cite": "Implement data quality checks and alerting so that silent failures stop reaching business users",
+    "verified": true
+   }
+  ],
+  "posting": "07_data_engineer",
+  "arm": "grounded",
+  "raw": "**1. How have you designed, built, and maintained batch pipelines in Airflow to reliably feed an analytics warehouse?**  \n- Grounded in: \"Build and maintain batch pipelines in Airflow that feed our analytics warehouse\"  \n- Strong answer includes: specific Airflow DAG architecture, task dependencies, scheduling choices, handling retries/backfills, monitoring (e.g., logs, UI), scaling considerations, and concrete examples of pipelines that successfully delivered data to a warehouse.  \n- Weak answer sounds like: \u201cI used Airflow to run ETL jobs; it worked fine.\u201d\n\n**2. Describe your experience modeling data with dbt and how you keep documentation up\u2011to\u2011date for analyst consumers.**  \n- Grounded in: \"Model data using dbt and maintain documentation for analyst consumers\"  \n- Strong answer includes: dbt project structure, use of models, tests, snapshots, macros, version control, generating docs with `dbt docs generate`, publishing docs (e.g., via dbt Cloud or a static site), and a process for keeping docs synchronized with model changes.  \n- Weak answer sounds like: \u201cI\u2019ve written dbt models and the docs are there.\u201d\n\n**3. Tell me about a time you implemented data\u2011quality checks and alerting to prevent silent failures from reaching business users.**  \n- Grounded in: \"Implement data quality checks and alerting so that silent failures stop reaching business users\"  \n- Strong answer includes: definition of quality metrics (e.g., row counts, null checks), tools or frameworks used (e.g., dbt tests, Great Expectations, custom SQL checks), alerting channels (Slack, PagerDuty, email), how thresholds were set, and a measurable reduction in undetected failures.  \n- Weak answer sounds like: \u201cI added some checks and alerts; they worked.\u201d\n\n**4. Give an example of how you collaborated with analysts to understand how data will actually be used.**  \n- Grounded in: \"Ability to work with analysts to understand how data will actually be used\"  \n- Strong answer includes: regular meetings or requirement\u2011gathering sessions, translating business questions into data models, iterating on schema based on analyst feedback, documenting usage patterns, and a concrete outcome (e.g., a dashboard that met analyst needs).  \n- Weak answer sounds like: \u201cI talked to analysts and built what they asked for.\u201d\n\n**5. When migrating legacy pipelines from Redshift to Snowflake, how would you ensure downstream dashboards remain functional?**  \n- Grounded in: \"Migrate legacy pipelines from Redshift to Snowflake without breaking downstream dashboards\"  \n- Strong answer includes: a migration plan (parallel run, schema compatibility checks, data validation, versioned releases), impact analysis on downstream objects, use of feature flags or shadow tables, testing strategy (unit, integration, UAT), rollback procedures, and communication with dashboard owners.  \n- Weak answer sounds like: \u201cI would just move the data and hope the dashboards still work.\u201d\n\n**6. Imagine a silent data\u2011pipeline failure occurs and a business user receives incorrect data before you are alerted. How would you respond to prevent recurrence?**  \n- Grounded in: \"Implement data quality checks and alerting so that silent failures stop reaching business users\"  \n- Strong answer includes: immediate incident triage steps, root\u2011cause analysis, rapid fix deployment, post\u2011mortem process, enhancements to quality checks (e.g., additional assertions, tighter thresholds), improving alerting latency, and updating runbooks.  \n- Weak answer sounds like: \u201cI would fix the bug and make sure it doesn\u2019t happen again.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 6,
+  "coverage": 0.75,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you designed, built, and maintained batch pipelines in Airflow to reliably feed an analytics warehouse?",
+    "cite": "Build and maintain batch pipelines in Airflow that feed our analytics warehouse",
+    "verified": true
+   },
+   {
+    "question": "Tell me about a migration you led from Redshift to Snowflake that required preserving existing downstream dashboards.",
+    "cite": "Migrate legacy pipelines from Redshift to Snowflake without breaking downstream dashboards",
+    "verified": true
+   },
+   {
+    "question": "What data\u2011quality checks and alerting mechanisms have you implemented to prevent silent failures from reaching business users?",
+    "cite": "Implement data quality checks and alerting so that silent failures stop reaching business users",
+    "verified": true
+   },
+   {
+    "question": "How do you approach data modeling with dbt and ensure documentation stays useful for analyst consumers?",
+    "cite": "Model data using dbt and maintain documentation for analyst consumers",
+    "verified": true
+   },
+   {
+    "question": "Describe a scenario where your 3+ years of production\u2011level SQL experience directly solved a business problem.",
+    "cite": "3+ years of experience with SQL in a production analytics environment",
+    "verified": true
+   },
+   {
+    "question": "How do you collaborate with analysts to understand their data usage needs, and how does that influence your engineering decisions?",
+    "cite": "Ability to work with analysts to understand how data will actually be used",
+    "verified": true
+   }
+  ],
+  "posting": "07_data_engineer",
+  "arm": "naive",
+  "raw": "**1. How have you designed, built, and maintained batch pipelines in Airflow to reliably feed an analytics warehouse?**  \n- Grounded in: \u201cBuild and maintain batch pipelines in Airflow that feed our analytics warehouse\u201d  \n- Strong answer includes: A concrete example (project, data volume, schedule), description of DAG structure, task dependencies, handling of retries/backfills, monitoring (e.g., logging, alerts), and how the pipeline\u2019s output was validated and consumed downstream. Mentions best\u2011practice Airflow features (e.g., sensors, XCom, pools) and any scaling or performance tuning performed.  \n- Weak answer sounds like: \u201cI\u2019ve used Airflow before to run some ETL jobs. It works fine and I just schedule the jobs.\u201d  \n\n---\n\n**2. Tell me about a migration you led from Redshift to Snowflake that required preserving existing downstream dashboards.**  \n- Grounded in: \u201cMigrate legacy pipelines from Redshift to Snowflake without breaking downstream dashboards\u201d  \n- Strong answer includes: A step\u2011by\u2011step migration plan (assessment, schema conversion, data copy strategy, testing), handling of differences in SQL dialect and performance tuning, validation techniques (e.g., row counts, checksum, dashboard sanity checks), communication with stakeholders, and a post\u2011migration monitoring plan that confirmed zero breakage.  \n- Weak answer sounds like: \u201cI moved data from Redshift to Snowflake once, and everything seemed fine.\u201d  \n\n---\n\n**3. What data\u2011quality checks and alerting mechanisms have you implemented to prevent silent failures from reaching business users?**  \n- Grounded in: \u201cImplement data quality checks and alerting so that silent failures stop reaching business users\u201d  \n- Strong answer includes: Specific checks (nulls, duplicates, referential integrity, statistical outliers), tools used (Great Expectations, dbt tests, custom SQL checks), how they were integrated into orchestration (Airflow sensors, Slack/email alerts, PagerDuty), escalation procedures, and an example where a failure was caught early and mitigated.  \n- Weak answer sounds like: \u201cI just add a try/except block and send an email if something goes wrong.\u201d  \n\n---\n\n**4. How do you approach data modeling with dbt and ensure documentation stays useful for analyst consumers?**  \n- Grounded in: \u201cModel data using dbt and maintain documentation for analyst consumers\u201d  \n- Strong answer includes: Explanation of dbt model design (staging, intermediate, marts), use of ref() for lineage, implementation of tests (schema, data), generation of docs (dbt docs, markdown, data catalog), collaboration with analysts to gather requirements, and a process for keeping docs up\u2011to\u2011date (e.g., CI/CD, version control, periodic reviews).  \n- Weak answer sounds like: \u201cI write dbt models and add a README file.\u201d  \n\n---\n\n**5. Describe a scenario where your 3+ years of production\u2011level SQL experience directly solved a business problem.**  \n- Grounded in: \u201c3+ years of experience with SQL in a production analytics environment\u201d  \n- Strong answer includes: Context (business question, data sources), complex SQL techniques used (window functions, CTEs, performance tuning, indexing), how the query was integrated into a pipeline or dashboard, measurable impact (time saved, revenue impact, decision enabled), and any lessons learned about maintainability or scalability.  \n- Weak answer sounds like: \u201cI\u2019ve written a lot of SELECT statements in my previous jobs.\u201d  \n\n---\n\n**6. How do you collaborate with analysts to understand their data usage needs, and how does that influence your engineering decisions?**  \n- Grounded in: \u201cAbility to work with analysts to understand how data will actually be used\u201d  \n- Strong answer includes: Regular communication methods (stand\u2011ups, requirement workshops, mock\u2011ups), translating business questions into technical specifications, iterative feedback loops (prototyping, validation with analysts), examples of design changes driven by analyst input (e.g., adding granularity, denormalizing tables, adjusting refresh frequency), and documentation of those decisions.  \n- Weak answer sounds like: \u201cI just give the analysts whatever data they ask for.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 5,
+  "precision": 0.8333333333333334,
+  "grounded_rate": 0.8333333333333334,
+  "requirements": 8,
+  "requirements_covered": 4,
+  "coverage": 0.5,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How would you design and implement \u201cattribution reporting across paid search, paid social and email\u201d to ensure the results are reliable and actionable?",
+    "cite": "Build attribution reporting across paid search, paid social and email",
+    "verified": true
+   },
+   {
+    "question": "Can you walk us through a recent project where you applied your \u201cSQL and spreadsheet modeling\u201d skills to solve a complex marketing analytics problem?",
+    "cite": "Proficiency with SQL and spreadsheet modeling",
+    "verified": true
+   },
+   {
+    "question": "Describe your process for \u201cmaintaining the weekly marketing performance review deck\u201d and how you ensure it stays relevant for cross\u2011functional stakeholders.",
+    "cite": "Maintain the weekly marketing performance review deck",
+    "verified": true
+   },
+   {
+    "question": "Tell us about a time you \u201cpartnered with finance on budget forecasting\u201d and how you reconciled differing priorities or assumptions.",
+    "cite": "Partner with finance on budget forecasting",
+    "verified": true
+   },
+   {
+    "question": "When you need to \u201cmeasure whether our marketing spend works, and tell us honestly when it does not,\u201d how do you approach presenting unfavorable results to senior leadership?",
+    "cite": "measure whether our marketing spend works, and tell us honestly when it does not.",
+    "verified": true
+   },
+   {
+    "question": "Given the \u201cunderstanding of the limits of last\u2011click attribution,\u201d how would you adjust your reporting to provide a more accurate view of channel performance?",
+    "cite": "Understanding of the limits of last\u2011click attribution",
+    "verified": false
+   }
+  ],
+  "posting": "08_marketing_analyst",
+  "arm": "grounded",
+  "raw": "**1. How would you design and implement \u201cattribution reporting across paid search, paid social and email\u201d to ensure the results are reliable and actionable?**  \n- Grounded in: \u201cBuild attribution reporting across paid search, paid social and email\u201d  \n- Strong answer includes: a step\u2011by\u2011step methodology (data collection, mapping clicks/impressions to conversions, choosing an attribution model, validation), tools used (SQL, data warehouse, visualization), handling data gaps, and how the report informs optimization.  \n- Weak answer sounds like: \u201cI\u2019d just pull the data and make a chart.\u201d  \n\n**2. Can you walk us through a recent project where you applied your \u201cSQL and spreadsheet modeling\u201d skills to solve a complex marketing analytics problem?**  \n- Grounded in: \u201cProficiency with SQL and spreadsheet modeling\u201d  \n- Strong answer includes: description of the business question, the SQL query logic (joins, window functions, CTEs), the spreadsheet model (pivot tables, scenario analysis), the insights generated, and impact on decisions.  \n- Weak answer sounds like: \u201cI know SQL and Excel, so I can do it.\u201d  \n\n**3. Describe your process for \u201cmaintaining the weekly marketing performance review deck\u201d and how you ensure it stays relevant for cross\u2011functional stakeholders.**  \n- Grounded in: \u201cMaintain the weekly marketing performance review deck\u201d  \n- Strong answer includes: cadence of data updates, source verification, visual design choices, tailoring narratives for different audiences, and feedback loops for continuous improvement.  \n- Weak answer sounds like: \u201cI just update the slides each week.\u201d  \n\n**4. Tell us about a time you \u201cpartnered with finance on budget forecasting\u201d and how you reconciled differing priorities or assumptions.**  \n- Grounded in: \u201cPartner with finance on budget forecasting\u201d  \n- Strong answer includes: collaboration framework (meetings, shared models), reconciling marketing KPIs with financial constraints, handling disagreements, and the outcome on budget allocation.  \n- Weak answer sounds like: \u201cI gave them the numbers and they did the rest.\u201d  \n\n**5. When you need to \u201cmeasure whether our marketing spend works, and tell us honestly when it does not,\u201d how do you approach presenting unfavorable results to senior leadership?**  \n- Grounded in: \u201cmeasure whether our marketing spend works, and tell us honestly when it does not.\u201d  \n- Strong answer includes: objective data collection, clear visualizations of ROI/ROAS, framing the story around actionable next steps, and strategies for maintaining credibility while proposing remediation.  \n- Weak answer sounds like: \u201cI\u2019d just say it\u2019s bad and move on.\u201d  \n\n**6. Given the \u201cunderstanding of the limits of last\u2011click attribution,\u201d how would you adjust your reporting to provide a more accurate view of channel performance?**  \n- Grounded in: \u201cUnderstanding of the limits of last\u2011click attribution\u201d  \n- Strong answer includes: explanation of last\u2011click pitfalls, incorporation of multi\u2011touch or algorithmic attribution models, use of incrementality tests, and communication of uncertainty to stakeholders.  \n- Weak answer sounds like: \u201cI\u2019d just note that it\u2019s limited.\u201d  "
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 1,
+  "precision": 0.16666666666666666,
+  "grounded_rate": 0.16666666666666666,
+  "requirements": 8,
+  "requirements_covered": 0,
+  "coverage": 0.0,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How do you determine whether a marketing channel\u2019s spend is delivering ROI, and how do you convey that insight to leadership?",
+    "cite": "You will measure whether our marketing spend works, and tell us honestly when it does not.",
+    "verified": true
+   },
+   {
+    "question": "Walk us through how you would build an attribution model that integrates paid search, paid social, and email.",
+    "cite": "Build attribution reporting across paid search, paid social and email.",
+    "verified": false
+   },
+   {
+    "question": "Describe a time you designed and executed an incrementality test with geo holdouts. What were the key challenges and results?",
+    "cite": "Run and analyze incrementality tests, including geo holdouts.",
+    "verified": false
+   },
+   {
+    "question": "What elements do you consider essential for a weekly marketing performance review deck, and how do you keep it both data\u2011rich and digestible?",
+    "cite": "Maintain the weekly marketing performance review deck.",
+    "verified": false
+   },
+   {
+    "question": "Explain how you would collaborate with finance to create a reliable marketing budget forecast.",
+    "cite": "Partner with finance on budget forecasting.",
+    "verified": false
+   },
+   {
+    "question": "Can you give an example of a complex SQL query you wrote for a marketing analysis and explain how you validated its accuracy?",
+    "cite": "Proficiency with SQL and spreadsheet modeling.",
+    "verified": false
+   }
+  ],
+  "posting": "08_marketing_analyst",
+  "arm": "naive",
+  "raw": "**1. How do you determine whether a marketing channel\u2019s spend is delivering ROI, and how do you convey that insight to leadership?**  \n- Grounded in: \u201cYou will measure whether our marketing spend works, and tell us honestly when it does not.\u201d  \n- Strong answer includes: A step\u2011by\u2011step framework (define goals/KPIs, collect clean data, apply appropriate attribution or incrementality methods, calculate ROI, benchmark against targets), concrete examples of past analyses where spend was re\u2011allocated, and a description of how findings were packaged (visual deck, executive summary, clear recommendations) for non\u2011technical stakeholders.  \n- Weak answer sounds like: \u201cI just look at the numbers and tell the team if it\u2019s good or bad.\u201d  \n\n---\n\n**2. Walk us through how you would build an attribution model that integrates paid search, paid social, and email.**  \n- Grounded in: \u201cBuild attribution reporting across paid search, paid social and email.\u201d  \n- Strong answer includes: Discussion of data sources and ETL process, choice of attribution methodology (e.g., multi\u2011touch, data\u2011driven, or custom weighting), handling of cross\u2011device and offline conversion lag, validation steps, and how the model will be visualized and updated regularly.  \n- Weak answer sounds like: \u201cI would just pull the data into a spreadsheet and assign credit equally.\u201d  \n\n---\n\n**3. Describe a time you designed and executed an incrementality test with geo holdouts. What were the key challenges and results?**  \n- Grounded in: \u201cRun and analyze incrementality tests, including geo holdouts.\u201d  \n- Strong answer includes: Selection criteria for test vs. control geos, sample size calculations, ensuring comparable baseline traffic, measurement of lift, dealing with spillover effects, statistical significance testing, and a clear outcome (e.g., identified a 12\u202f% lift that changed budget allocation).  \n- Weak answer sounds like: \u201cI set up a test, looked at the numbers, and said it worked.\u201d  \n\n---\n\n**4. What elements do you consider essential for a weekly marketing performance review deck, and how do you keep it both data\u2011rich and digestible?**  \n- Grounded in: \u201cMaintain the weekly marketing performance review deck.\u201d  \n- Strong answer includes: Core sections (KPIs vs. targets, channel breakdown, attribution insights, incremental test updates, budget variance), use of visual hierarchy (charts, traffic lights), storytelling flow, automation of data pulls, and a process for incorporating stakeholder feedback each week.  \n- Weak answer sounds like: \u201cI just put the numbers in a PowerPoint and send it out.\u201d  \n\n---\n\n**5. Explain how you would collaborate with finance to create a reliable marketing budget forecast.**  \n- Grounded in: \u201cPartner with finance on budget forecasting.\u201d  \n- Strong answer includes: Aligning on forecasting horizon and assumptions, sharing historical spend\u2011performance curves, building a joint model (e.g., regression or scenario analysis) that ties spend to expected revenue or leads, regular sync meetings to reconcile variances, and documenting the process for auditability.  \n- Weak answer sounds like: \u201cI would give them the numbers and they would do the rest.\u201d  \n\n---\n\n**6. Can you give an example of a complex SQL query you wrote for a marketing analysis and explain how you validated its accuracy?**  \n- Grounded in: \u201cProficiency with SQL and spreadsheet modeling.\u201d  \n- Strong answer includes: A brief description of the query\u2019s purpose (e.g., joining click, impression, and conversion tables across multiple channels, applying window functions for cohort analysis), performance considerations (indexes, CTEs), and validation steps (row\u2011level checks, comparing aggregates to known totals, peer code review).  \n- Weak answer sounds like: \u201cI know SQL, so I can write queries when needed.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 6,
+  "coverage": 0.75,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "Can you walk me through how you would build and maintain end\u2011to\u2011end test suites using Playwright, including test organization and data management?",
+    "cite": "Build and maintain end-to-end test suites using Playwright",
+    "verified": true
+   },
+   {
+    "question": "Describe your experience integrating automated test suites into CI pipelines and the key factors you consider to keep the runs reliable.",
+    "cite": "Experience integrating test suites into CI pipelines",
+    "verified": true
+   },
+   {
+    "question": "What concrete actions have you taken to reduce a test suite runtime that was blocking deploys for 50 minutes, and how did you quantify the improvement?",
+    "cite": "Reduce our test suite runtime, which currently blocks deploys for 50 minutes",
+    "verified": true
+   },
+   {
+    "question": "Give a specific example of how you have worked with developers to improve the testability of a new feature.",
+    "cite": "Work with developers to improve testability of new features",
+    "verified": true
+   },
+   {
+    "question": "When you encounter flaky tests, what systematic process do you follow to triage them and drive down the flake rate?",
+    "cite": "Triage flaky tests and drive down the flake rate",
+    "verified": true
+   },
+   {
+    "question": "How would you advocate for quality while ensuring you do not become a bottleneck in the development workflow?",
+    "cite": "Ability to advocate for quality without becoming a bottleneck",
+    "verified": true
+   }
+  ],
+  "posting": "09_qa_engineer",
+  "arm": "grounded",
+  "raw": "**1. Can you walk me through how you would build and maintain end\u2011to\u2011end test suites using Playwright, including test organization and data management?**  \n- Grounded in: \"Build and maintain end-to-end test suites using Playwright\"  \n- Strong answer includes: a clear test architecture (e.g., page\u2011object or component\u2011object model), use of Playwright fixtures, strategy for test data (static fixtures vs. dynamic generation), version\u2011control practices, handling of test maintenance (refactoring, flaky\u2011test mitigation), and examples of scaling the suite.  \n- Weak answer sounds like: \u201cI\u2019ve used Playwright before and wrote some tests, so I\u2019d just keep adding more.\u201d\n\n**2. Describe your experience integrating automated test suites into CI pipelines and the key factors you consider to keep the runs reliable.**  \n- Grounded in: \"Experience integrating test suites into CI pipelines\"  \n- Strong answer includes: specific CI tools used (e.g., GitHub Actions, Azure Pipelines, Jenkins), steps for environment provisioning, caching dependencies, parallel execution, reporting/artifact handling, handling of secrets, and how you verify stability across runs.  \n- Weak answer sounds like: \u201cI just added a script to the CI and it works.\u201d\n\n**3. What concrete actions have you taken to reduce a test suite runtime that was blocking deploys for 50 minutes, and how did you quantify the improvement?**  \n- Grounded in: \"Reduce our test suite runtime, which currently blocks deploys for 50 minutes\"  \n- Strong answer includes: identifying bottlenecks (slow tests, unnecessary UI steps), introducing parallelism or test sharding, test selection/impact analysis, optimizing fixtures, measuring baseline vs. post\u2011optimisation times, and reporting the reduction (e.g., from 50\u202fmin to <15\u202fmin).  \n- Weak answer sounds like: \u201cI just made the tests run faster.\u201d\n\n**4. Give a specific example of how you have worked with developers to improve the testability of a new feature.**  \n- Grounded in: \"Work with developers to improve testability of new features\"  \n- Strong answer includes: early collaboration (design reviews), suggesting hooks or dependency injection, adding stable selectors, creating test\u2011only APIs, co\u2011authoring documentation, and the resulting impact on test coverage or maintenance effort.  \n- Weak answer sounds like: \u201cI told the developers to write better code.\u201d\n\n**5. When you encounter flaky tests, what systematic process do you follow to triage them and drive down the flake rate?**  \n- Grounded in: \"Triage flaky tests and drive down the flake rate\"  \n- Strong answer includes: reproducing flakiness locally, collecting logs and environment data, isolating external dependencies, using Playwright\u2019s tracing, categorizing root causes (timing, network, state), fixing underlying issues or adding reliable waits, and tracking flake\u2011rate metrics over time.  \n- Weak answer sounds like: \u201cI just delete flaky tests.\u201d\n\n**6. How would you advocate for quality while ensuring you do not become a bottleneck in the development workflow?**  \n- Grounded in: \"Ability to advocate for quality without becoming a bottleneck\"  \n- Strong answer includes: establishing clear quality standards, automating checks, providing timely feedback, prioritizing critical tests, empowering teams with self\u2011service test tools, measuring impact (e.g., lead time), and communicating trade\u2011offs rather than imposing gatekeeping.  \n- Weak answer sounds like: \u201cI would just enforce strict testing no matter what.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 5,
+  "precision": 0.8333333333333334,
+  "grounded_rate": 0.8333333333333334,
+  "requirements": 8,
+  "requirements_covered": 5,
+  "coverage": 0.625,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you built and maintained end\u2011to\u2011end test suites using Playwright in a production environment?",
+    "cite": "Build and maintain end\u2011to\u2011end test suites using Playwright",
+    "verified": false
+   },
+   {
+    "question": "Can you walk us through a specific initiative you led to cut test suite runtime, especially when it was blocking deployments?",
+    "cite": "Reduce our test suite runtime, which currently blocks deploys for 50 minutes",
+    "verified": true
+   },
+   {
+    "question": "Describe your process for triaging flaky tests and the steps you take to lower the overall flake rate.",
+    "cite": "Triage flaky tests and drive down the flake rate",
+    "verified": true
+   },
+   {
+    "question": "How do you collaborate with developers to improve the testability of new features? Give a recent example.",
+    "cite": "Work with developers to improve testability of new features",
+    "verified": true
+   },
+   {
+    "question": "What experience do you have integrating automated test suites into CI pipelines, and what challenges have you overcome?",
+    "cite": "Experience integrating test suites into CI pipelines",
+    "verified": true
+   },
+   {
+    "question": "In what ways have you advocated for quality while ensuring you don\u2019t become a bottleneck for the team?",
+    "cite": "Ability to advocate for quality without becoming a bottleneck",
+    "verified": true
+   }
+  ],
+  "posting": "09_qa_engineer",
+  "arm": "naive",
+  "raw": "**1. How have you built and maintained end\u2011to\u2011end test suites using Playwright in a production environment?**  \n- Grounded in: \u201cBuild and maintain end\u2011to\u2011end test suites using Playwright\u201d  \n- Strong answer includes: a concrete example of a Playwright project, description of test architecture (page objects, fixtures, parallel execution), strategies for keeping tests reliable (selectors, retries), and how they handled maintenance (refactoring, version upgrades).  \n- Weak answer sounds like: \u201cI\u2019ve used Playwright before and wrote some tests, it works well.\u201d\n\n---\n\n**2. Can you walk us through a specific initiative you led to cut test suite runtime, especially when it was blocking deployments?**  \n- Grounded in: \u201cReduce our test suite runtime, which currently blocks deploys for 50 minutes\u201d  \n- Strong answer includes: baseline metrics, identification of bottlenecks (e.g., redundant tests, slow API calls), concrete actions taken (test sharding, selective test runs, mocking, parallelism), and measurable results (e.g., reduced runtime from 50\u202fmin to 12\u202fmin).  \n- Weak answer sounds like: \u201cI always try to make tests faster, maybe by running them in parallel.\u201d\n\n---\n\n**3. Describe your process for triaging flaky tests and the steps you take to lower the overall flake rate.**  \n- Grounded in: \u201cTriage flaky tests and drive down the flake rate\u201d  \n- Strong answer includes: a systematic approach (collecting flake data, categorizing root causes, reproducing locally), tools used (test dashboards, logs), remediation tactics (stable selectors, retry logic, environment stabilization), and evidence of improvement (e.g., flake rate dropped from 15\u202f% to <2\u202f%).  \n- Weak answer sounds like: \u201cI just delete flaky tests or mark them as skipped.\u201d\n\n---\n\n**4. How do you collaborate with developers to improve the testability of new features? Give a recent example.**  \n- Grounded in: \u201cWork with developers to improve testability of new features\u201d  \n- Strong answer includes: early involvement in design discussions, advocating for dependency injection or feature flags, suggesting modular code, providing sample test hooks, and a story where this collaboration reduced test effort or prevented future bugs.  \n- Weak answer sounds like: \u201cI tell developers to write testable code, that\u2019s it.\u201d\n\n---\n\n**5. What experience do you have integrating automated test suites into CI pipelines, and what challenges have you overcome?**  \n- Grounded in: \u201cExperience integrating test suites into CI pipelines\u201d  \n- Strong answer includes: specific CI tools (GitHub Actions, Azure Pipelines, Jenkins), configuration details (caching, parallel jobs, environment setup), handling of flaky tests or resource constraints, and how they ensured fast feedback without breaking the pipeline.  \n- Weak answer sounds like: \u201cI\u2019ve added tests to CI before, it works fine.\u201d\n\n---\n\n**6. In what ways have you advocated for quality while ensuring you don\u2019t become a bottleneck for the team?**  \n- Grounded in: \u201cAbility to advocate for quality without becoming a bottleneck\u201d  \n- Strong answer includes: establishing clear quality metrics, automating repetitive checks, empowering the team with self\u2011service testing tools, setting realistic review turn\u2011arounds, and an example where they balanced thoroughness with delivery speed.  \n- Weak answer sounds like: \u201cI always push for more testing, even if it slows things down.\u201d"
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 5,
+  "coverage": 0.625,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How do you approach writing and maintaining reference documentation for our REST and GraphQL APIs?",
+    "cite": "Write and maintain reference documentation for our REST and GraphQL APIs",
+    "verified": true
+   },
+   {
+    "question": "Can you describe a recent project where you built runnable quickstarts in Python, JavaScript and Go, and how you ensured they stayed functional as the underlying APIs evolved?",
+    "cite": "Build runnable quickstarts in Python, JavaScript and Go",
+    "verified": true
+   },
+   {
+    "question": "Tell me about a time you collaborated with engineers to document changes",
+    "cite": "Work with engineers to document changes before they ship, not after",
+    "verified": true
+   },
+   {
+    "question": "What strategies have you used to own and evolve the information architecture of a docs site, ensuring developers can find what they need quickly?",
+    "cite": "Own the information architecture of the docs site",
+    "verified": true
+   },
+   {
+    "question": "Our posting states that \u201cOur API documentation is the main reason developers either adopt us or leave.\u201d How have you measured the impact of documentation quality on developer adoption or retention in past roles?",
+    "cite": "Our API documentation is the main reason developers either adopt us or leave.",
+    "verified": true
+   },
+   {
+    "question": "Describe your experience with docs\u2011as\u2011code workflows and Git. How do you leverage these tools to keep documentation reliable and reviewable?",
+    "cite": "Experience with docs-as-code workflows and Git",
+    "verified": true
+   }
+  ],
+  "posting": "10_technical_writer",
+  "arm": "grounded",
+  "raw": "**1. How do you approach writing and maintaining reference documentation for our REST and GraphQL APIs?**  \n- Grounded in: \"Write and maintain reference documentation for our REST and GraphQL APIs\"  \n- Strong answer includes: A clear process for gathering API specs, using version control, keeping docs in sync with code, handling both REST (e.g., OpenAPI) and GraphQL schema documentation, and examples of tooling or style guides used.  \n- Weak answer sounds like: General statements about \u201cwriting docs\u201d without mentioning REST, GraphQL, or maintenance practices.\n\n**2. Can you describe a recent project where you built runnable quickstarts in Python, JavaScript and Go, and how you ensured they stayed functional as the underlying APIs evolved?**  \n- Grounded in: \"Build runnable quickstarts in Python, JavaScript and Go\"  \n- Strong answer includes: Specific quickstart examples, the build/test automation used, how code samples were version\u2011controlled, and a strategy for updating them when API contracts changed.  \n- Weak answer sounds like: Vague mention of \u201cI wrote some code samples\u201d without linking to the three languages or maintenance.\n\n**3. Tell me about a time you collaborated with engineers to document changes **before they ship, not after**. How did you keep the documentation timeline aligned with the development schedule?**  \n- Grounded in: \"Work with engineers to document changes before they ship, not after\"  \n- Strong answer includes: Concrete collaboration methods (e.g., documentation sprints, pull\u2011request reviews, shared tickets), communication cadence, and outcomes showing documentation was ready at release.  \n- Weak answer sounds like: General teamwork praise without reference to the \u201cbefore they ship\u201d constraint.\n\n**4. What strategies have you used to own and evolve the information architecture of a docs site, ensuring developers can find what they need quickly?**  \n- Grounded in: \"Own the information architecture of the docs site\"  \n- Strong answer includes: Taxonomy design, navigation hierarchy, search optimization, user\u2011testing or analytics used to iterate, and examples of measurable improvements.  \n- Weak answer sounds like: \u201cI just organized the pages\u201d without depth or metrics.\n\n**5. Our posting states that \u201cOur API documentation is the main reason developers either adopt us or leave.\u201d How have you measured the impact of documentation quality on developer adoption or retention in past roles?**  \n- Grounded in: \"Our API documentation is the main reason developers either adopt us or leave.\"  \n- Strong answer includes: Specific metrics (e.g., time\u2011to\u2011first\u2011call, support tickets, NPS, conversion rates), A/B testing of docs, or case studies showing documentation changes directly affected adoption.  \n- Weak answer sounds like: \u201cGood docs are important\u201d without any evidence or measurement.\n\n**6. Describe your experience with docs\u2011as\u2011code workflows and Git. How do you leverage these tools to keep documentation reliable and reviewable?**  \n- Grounded in: \"Experience with docs-as-code workflows and Git\"  \n- Strong answer includes: Use of Markdown/reStructuredText, static site generators, CI pipelines that lint and build docs, pull\u2011request review processes, and how version control enables traceability.  \n- Weak answer sounds like: \u201cI\u2019ve used Git before\u201d without linking it to a docs\u2011as\u2011code process."
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 6,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 6,
+  "coverage": 0.75,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How do you ensure that API documentation stays up\u2011to\u2011date with code changes, especially when working on fast\u2011moving features?",
+    "cite": "Work with engineers to document changes before they ship, not after",
+    "verified": true
+   },
+   {
+    "question": "Can you walk us through a recent reference guide you wrote for a REST or GraphQL API, highlighting how you organized the information and why?",
+    "cite": "Write and maintain reference documentation for our REST and GraphQL APIs",
+    "verified": true
+   },
+   {
+    "question": "Describe a quickstart tutorial you built in Python, JavaScript, or Go that was runnable end\u2011to\u2011end. What challenges did you face and how did you overcome them?",
+    "cite": "Build runnable quickstarts in Python, JavaScript and Go",
+    "verified": true
+   },
+   {
+    "question": "What does \u201cinformation architecture\u201d mean to you in the context of a developer documentation site, and how have you applied it in the past?",
+    "cite": "Own the information architecture of the docs site",
+    "verified": true
+   },
+   {
+    "question": "How comfortable are you reading and interpreting code in a language you\u2019re less familiar with, and can you give an example of documenting something you learned on the fly?",
+    "cite": "Ability to read code in at least one language well enough to write about it",
+    "verified": true
+   },
+   {
+    "question": "Which docs\u2011as\u2011code tools and Git workflows have you used, and how have they improved the quality or speed of your documentation delivery?",
+    "cite": "Experience with docs-as-code workflows and Git",
+    "verified": true
+   }
+  ],
+  "posting": "10_technical_writer",
+  "arm": "naive",
+  "raw": "**1. How do you ensure that API documentation stays up\u2011to\u2011date with code changes, especially when working on fast\u2011moving features?**  \n- Grounded in: \u201cWork with engineers to document changes before they ship, not after\u201d  \n- Strong answer includes: a concrete process (e.g., attending sprint planning, reviewing pull requests, using feature flags, setting documentation checkpoints, collaborating in daily stand\u2011ups), tools used (Git, CI pipelines, docs\u2011as\u2011code), examples of reducing lag between code and docs, and metrics that show improvement.  \n- Weak answer sounds like: \u201cI just write the docs after the feature is released\u201d or \u201cI ask the engineers what changed and then I update it later.\u201d\n\n---\n\n**2. Can you walk us through a recent reference guide you wrote for a REST or GraphQL API, highlighting how you organized the information and why?**  \n- Grounded in: \u201cWrite and maintain reference documentation for our REST and GraphQL APIs\u201d  \n- Strong answer includes: a brief description of the API, the structure chosen (endpoints, request/response schemas, error handling, examples), rationale for the hierarchy, use of consistent terminology, and any usability testing or feedback incorporated.  \n- Weak answer sounds like: \u201cI just listed all the endpoints in a table\u201d or \u201cI copied the OpenAPI spec and called it a day.\u201d\n\n---\n\n**3. Describe a quickstart tutorial you built in Python, JavaScript, or Go that was runnable end\u2011to\u2011end. What challenges did you face and how did you overcome them?**  \n- Grounded in: \u201cBuild runnable quickstarts in Python, JavaScript and Go\u201d  \n- Strong answer includes: the problem the quickstart solves, the tech stack, steps to make it self\u2011contained (dependency management, environment setup, CI testing), handling of versioning, and a specific obstacle (e.g., authentication, network calls) with the solution and outcome (e.g., reduced onboarding time).  \n- Weak answer sounds like: \u201cI wrote a short code snippet and posted it\u201d or \u201cI just pasted the sample from the SDK.\u201d\n\n---\n\n**4. What does \u201cinformation architecture\u201d mean to you in the context of a developer documentation site, and how have you applied it in the past?**  \n- Grounded in: \u201cOwn the information architecture of the docs site\u201d  \n- Strong answer includes: definition (hierarchical organization, navigation, taxonomy, searchability), methods used (card sorting, user personas, analytics), concrete changes made (e.g., reorganizing sections, adding cross\u2011links, improving breadcrumbs), and measurable impact on findability or user satisfaction.  \n- Weak answer sounds like: \u201cI make sure the pages look nice\u201d or \u201cI just follow the default layout the tool gives me.\u201d\n\n---\n\n**5. How comfortable are you reading and interpreting code in a language you\u2019re less familiar with, and can you give an example of documenting something you learned on the fly?**  \n- Grounded in: \u201cAbility to read code in at least one language well enough to write about it\u201d  \n- Strong answer includes: the language(s) they\u2019re proficient in, a recent instance where they had to understand unfamiliar code (e.g., a new SDK, a microservice written in Go), steps taken (reading tests, running the code, consulting teammates), and how they produced accurate documentation despite the learning curve.  \n- Weak answer sounds like: \u201cI only document what I already know\u201d or \u201cI ask someone else to explain it to me and then I copy what they say.\u201d\n\n---\n\n**6. Which docs\u2011as\u2011code tools and Git workflows have you used, and how have they improved the quality or speed of your documentation delivery?**  \n- Grounded in: \u201cExperience with docs-as-code workflows and Git\u201d  \n- Strong answer includes: specific tools (e.g., MkDocs, Sphinx, Docusaurus, Swagger/OpenAPI, Asciidoctor), CI/CD integration (linting, preview builds, automated publishing), branching strategies (feature branches, PR reviews), and concrete benefits (fewer merge conflicts, versioned docs, traceability).  \n- Weak answer sounds like: \u201cI use Git to store my docs\u201d or \u201cI just write Markdown and push it.\u201d"
+ },
+ {
+  "parsed": 3,
+  "cited": 3,
+  "verified": 3,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 3,
+  "coverage": 0.375,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "** How have you applied *self\u2011supervised pretraining approaches* to improve speech recognition performance, and what metrics did you use to evaluate the impact? - Grounded in: \u201cself\u2011supervised pretraining approaches\u201d - Strong answer includes: a specific self\u2011supervised method (e.g., wav2vec 2.0, HuBERT), description of the training pipeline, quantitative results (e.g., relative WER reduction), and discussion of ablation or comparison to baselines. - Weak answer sounds like: \u201cI\u2019ve read about them and think they\u2019re useful,\u201d without concrete implementation or results.",
+    "cite": "acoustic and language modeling for languages with under 100 hours of labelled audio",
+    "verified": true
+   },
+   {
+    "question": "** Give an example of how you have *Mentor[ed] interns and collaborate[ed] with engineering on evaluation infrastructure*. What was the outcome for the team\u2019s workflow? - Grounded in: \u201cMentor interns and collaborate with engineering on evaluation infrastructure\u201d - Strong answer includes: mentorship activities (code reviews, design sessions), specific contributions to building or improving an evaluation pipeline (e.g., automated metrics, CI integration), and measurable impact such as reduced turnaround time or higher reproducibility. - Weak answer sounds like: \u201cI like helping people and I\u2019ve worked with engineers before,\u201d without concrete actions or results.",
+    "cite": "Publish findings at venues such as Interspeech and ICASSP",
+    "verified": true
+   },
+   {
+    "question": "** Imagine you need to *Design and run experiments on acoustic and language modeling for languages with under 100 hours of labelled audio* while meeting a tight deadline. How would you prioritize experiments and validate results? - Grounded in: \u201cDesign and run experiments on acoustic and language modeling for languages with under 100 hours of labelled audio\u201d - Strong answer includes: a systematic experiment plan (baseline \u2192 data augmentation \u2192 model scaling), use of rapid prototyping tools, clear success criteria, and strategies for quick yet reliable validation (e.g., cross\u2011validation, statistical significance testing). - Weak answer sounds like: \u201cI would just try a few things and see what works,\u201d lacking a structured approach.",
+    "cite": "Transfer successful research into the production recognition stack",
+    "verified": true
+   }
+  ],
+  "posting": "11_research_scientist",
+  "arm": "grounded",
+  "raw": "**1.** How have you applied *self\u2011supervised pretraining approaches* to improve speech recognition performance, and what metrics did you use to evaluate the impact?  \n- Grounded in: \u201cself\u2011supervised pretraining approaches\u201d  \n- Strong answer includes: a specific self\u2011supervised method (e.g., wav2vec\u202f2.0, HuBERT), description of the training pipeline, quantitative results (e.g., relative WER reduction), and discussion of ablation or comparison to baselines.  \n- Weak answer sounds like: \u201cI\u2019ve read about them and think they\u2019re useful,\u201d without concrete implementation or results.  \n\n**2.** Describe a project where you performed *acoustic and language modeling for languages with under 100 hours of labelled audio*. Which techniques did you employ to mitigate data scarcity?  \n- Grounded in: \u201cacoustic and language modeling for languages with under 100 hours of labelled audio\u201d  \n- Strong answer includes: data\u2011augmentation strategies, transfer learning or multilingual modeling, use of unsupervised or semi\u2011supervised data, and concrete performance numbers showing improvement over a baseline.  \n- Weak answer sounds like: \u201cI would just use the same models as for high\u2011resource languages,\u201d with no detail on low\u2011resource tactics.  \n\n**3.** Give an example of how you have *Mentor[ed] interns and collaborate[ed] with engineering on evaluation infrastructure*. What was the outcome for the team\u2019s workflow?  \n- Grounded in: \u201cMentor interns and collaborate with engineering on evaluation infrastructure\u201d  \n- Strong answer includes: mentorship activities (code reviews, design sessions), specific contributions to building or improving an evaluation pipeline (e.g., automated metrics, CI integration), and measurable impact such as reduced turnaround time or higher reproducibility.  \n- Weak answer sounds like: \u201cI like helping people and I\u2019ve worked with engineers before,\u201d without concrete actions or results.  \n\n**4.** Tell us about a time you *Publish[ed] findings at venues such as Interspeech and ICASSP*. How did you ensure the work met the standards of those conferences?  \n- Grounded in: \u201cPublish findings at venues such as Interspeech and ICASSP\u201d  \n- Strong answer includes: selection of a novel research problem, rigorous experimental design, thorough ablation studies, clear writing, peer\u2011review feedback handling, and the final acceptance outcome.  \n- Weak answer sounds like: \u201cI have submitted papers before,\u201d with no specifics on the process or quality controls.  \n\n**5.** Imagine you need to *Design and run experiments on acoustic and language modeling for languages with under 100 hours of labelled audio* while meeting a tight deadline. How would you prioritize experiments and validate results?  \n- Grounded in: \u201cDesign and run experiments on acoustic and language modeling for languages with under 100 hours of labelled audio\u201d  \n- Strong answer includes: a systematic experiment plan (baseline \u2192 data augmentation \u2192 model scaling), use of rapid prototyping tools, clear success criteria, and strategies for quick yet reliable validation (e.g., cross\u2011validation, statistical significance testing).  \n- Weak answer sounds like: \u201cI would just try a few things and see what works,\u201d lacking a structured approach.  \n\n**6.** Describe the steps you would take to *Transfer successful research into the production recognition stack* and how you would measure the success of that transfer.  \n- Grounded in: \u201cTransfer successful research into the production recognition stack\u201d  \n- Strong answer includes: integration workflow (containerization, API design), performance monitoring (real\u2011world WER, latency, resource usage), rollback plan, collaboration with product/ops teams, and post\u2011deployment evaluation metrics.  \n- Weak answer sounds like: \u201cI would hand over the code to the engineers and hope it works,\u201d without concrete integration or measurement steps.  "
+ },
+ {
+  "parsed": 6,
+  "cited": 6,
+  "verified": 5,
+  "precision": 0.8333333333333334,
+  "grounded_rate": 0.8333333333333334,
+  "requirements": 8,
+  "requirements_covered": 5,
+  "coverage": 0.625,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How would you design an experiment to evaluate acoustic models for a language that has less than 100 hours of labelled audio?",
+    "cite": "Design and run experiments on acoustic and language modeling for languages with under 100 hours of labelled audio",
+    "verified": true
+   },
+   {
+    "question": "Can you give an example of a recent paper you published (or co\u2011authored) that would be relevant to low\u2011resource speech recognition, and explain its impact?",
+    "cite": "Publication record in speech or language processing",
+    "verified": true
+   },
+   {
+    "question": "Describe a situation where you performed a careful ablation study. What did you discover, and how did it influence the final system?",
+    "cite": "Strong experimental discipline, including careful ablation studies",
+    "verified": true
+   },
+   {
+    "question": "What experience do you have with self\u2011supervised pretraining for speech, and how would you apply it to improve a low\u2011resource language model?",
+    "cite": "Experience with self\u2011supervised pretraining approaches",
+    "verified": false
+   },
+   {
+    "question": "How would you translate a successful research prototype into the production recognition stack used by the company?",
+    "cite": "Transfer successful research into the production recognition stack",
+    "verified": true
+   },
+   {
+    "question": "Tell us about a time you mentored an intern or junior colleague on a research project. What approach did you take and what was the outcome?",
+    "cite": "Mentor interns and collaborate with engineering on evaluation infrastructure",
+    "verified": true
+   }
+  ],
+  "posting": "11_research_scientist",
+  "arm": "naive",
+  "raw": "**1. How would you design an experiment to evaluate acoustic models for a language that has less than 100 hours of labelled audio?**  \n- Grounded in: \u201cDesign and run experiments on acoustic and language modeling for languages with under 100 hours of labelled audio\u201d  \n- Strong answer includes: a clear hypothesis, data preprocessing steps, a strategy for handling data scarcity (e.g., data augmentation, transfer learning, self\u2011supervised pre\u2011training), a description of baseline and ablation conditions, metrics for evaluation, and a plan for statistical significance testing.  \n- Weak answer sounds like: \u201cI would just train a model on the data and see how it does.\u201d  \n\n---\n\n**2. Can you give an example of a recent paper you published (or co\u2011authored) that would be relevant to low\u2011resource speech recognition, and explain its impact?**  \n- Grounded in: \u201cPublication record in speech or language processing\u201d  \n- Strong answer includes: the paper\u2019s title, venue, the specific problem addressed, methodology, results (quantitative improvements), and how the work advances low\u2011resource speech or could be applied to the team\u2019s goals.  \n- Weak answer sounds like: \u201cI have a few papers, but I can\u2019t remember the details right now.\u201d  \n\n---\n\n**3. Describe a situation where you performed a careful ablation study. What did you discover, and how did it influence the final system?**  \n- Grounded in: \u201cStrong experimental discipline, including careful ablation studies\u201d  \n- Strong answer includes: the components being ablated, the experimental setup, controlled variables, quantitative findings, insights gained (e.g., which component contributed most), and how those insights guided model redesign or deployment decisions.  \n- Weak answer sounds like: \u201cI usually just try a few things and pick the best one.\u201d  \n\n---\n\n**4. What experience do you have with self\u2011supervised pretraining for speech, and how would you apply it to improve a low\u2011resource language model?**  \n- Grounded in: \u201cExperience with self\u2011supervised pretraining approaches\u201d  \n- Strong answer includes: specific self\u2011supervised frameworks used (e.g., wav2vec\u202f2.0, HuBERT), data requirements, fine\u2011tuning strategy for limited labelled data, any challenges faced, and measurable gains achieved in low\u2011resource settings.  \n- Weak answer sounds like: \u201cI know about self\u2011supervised learning, but I haven\u2019t used it much.\u201d  \n\n---\n\n**5. How would you translate a successful research prototype into the production recognition stack used by the company?**  \n- Grounded in: \u201cTransfer successful research into the production recognition stack\u201d  \n- Strong answer includes: steps such as code modularization, performance profiling, scalability considerations, integration testing, collaboration with engineering teams, monitoring in production, and handling model versioning and rollback.  \n- Weak answer sounds like: \u201cI would just give the code to the engineers and they can figure it out.\u201d  \n\n---\n\n**6. Tell us about a time you mentored an intern or junior colleague on a research project. What approach did you take and what was the outcome?**  \n- Grounded in: \u201cMentor interns and collaborate with engineering on evaluation infrastructure\u201d  \n- Strong answer includes: the mentee\u2019s background, the mentorship goals, concrete actions (e.g., code reviews, teaching experimental design, setting milestones), how you facilitated collaboration with engineering, and measurable results such as a completed project, a paper, or skill development.  \n- Weak answer sounds like: \u201cI usually let interns figure things out on their own.\u201d"
+ },
+ {
+  "parsed": 3,
+  "cited": 3,
+  "verified": 3,
+  "precision": 1.0,
+  "grounded_rate": 1.0,
+  "requirements": 8,
+  "requirements_covered": 3,
+  "coverage": 0.375,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "** How have you personally pulled usage reports to support your account strategy? - Grounded in: \u201cyou should be able to pull usage reports yourself\u201d - Strong answer includes: a step\u2011by\u2011step description of the data sources accessed, tools or query methods used, metrics extracted, how the data was validated, and concrete ways the report influenced customer decisions. - Weak answer sounds like: \u201cI just ask the analytics team for the numbers\u201d or gives a vague \u201cI look at the dashboard\u201d.",
+    "cite": "own the renewal forecast",
+    "verified": true
+   },
+   {
+    "question": "** Can you describe a specific instance where you drove adoption and renewal across your accounts? - Grounded in: \u201cDrive adoption and renewal across your accounts\u201d - Strong answer includes: the size and type of accounts, adoption metrics targeted, actions taken (training, onboarding, usage nudges), obstacles overcome, and the renewal outcome (e.g., % increase, dollar value). - Weak answer sounds like: \u201cI always make sure customers are happy so they renew\u201d.",
+    "cite": "Identify expansion opportunities and partner with sales to close them",
+    "verified": true
+   },
+   {
+    "question": "** If an executive stakeholder questions the value of a quarterly business review, how would you keep the meeting productive and aligned with their expectations? - Grounded in: \u201cRun quarterly business reviews with executive stakeholders\u201d - Strong answer includes: preparation tactics (customized KPI deck, executive summary), techniques for handling objections, ways to demonstrate ROI, and a follow\u2011up plan. - Weak answer sounds like: \u201cI would just go ahead with the agenda anyway\u201d.",
+    "cite": "Act as the voice of the customer to product, with evidence rather than anecdote",
+    "verified": true
+   }
+  ],
+  "posting": "12_customer_success",
+  "arm": "grounded",
+  "raw": "**1.** How have you personally pulled usage reports to support your account strategy?  \n- Grounded in: \u201cyou should be able to pull usage reports yourself\u201d  \n- Strong answer includes: a step\u2011by\u2011step description of the data sources accessed, tools or query methods used, metrics extracted, how the data was validated, and concrete ways the report influenced customer decisions.  \n- Weak answer sounds like: \u201cI just ask the analytics team for the numbers\u201d or gives a vague \u201cI look at the dashboard\u201d.\n\n**2.** What is your approach to building and maintaining the renewal forecast for a portfolio of enterprise accounts?  \n- Grounded in: \u201cown the renewal forecast\u201d  \n- Strong answer includes: a clear forecasting methodology (e.g., historical renewal rates, usage trends, health scores), frequency of updates, collaboration with finance or sales, and examples of accuracy metrics achieved.  \n- Weak answer sounds like: \u201cI just estimate it based on gut feeling\u201d.\n\n**3.** Can you describe a specific instance where you drove adoption and renewal across your accounts?  \n- Grounded in: \u201cDrive adoption and renewal across your accounts\u201d  \n- Strong answer includes: the size and type of accounts, adoption metrics targeted, actions taken (training, onboarding, usage nudges), obstacles overcome, and the renewal outcome (e.g., % increase, dollar value).  \n- Weak answer sounds like: \u201cI always make sure customers are happy so they renew\u201d.\n\n**4.** Tell me about a time you identified an expansion opportunity and partnered with sales to close it.  \n- Grounded in: \u201cIdentify expansion opportunities and partner with sales to close them\u201d  \n- Strong answer includes: how the opportunity was discovered (usage data, customer request), the collaborative process with sales (joint calls, proposal development), the negotiation steps, and the final result (new ARR, product upsell).  \n- Weak answer sounds like: \u201cI tell sales about any upsell chance and they handle it\u201d.\n\n**5.** If an executive stakeholder questions the value of a quarterly business review, how would you keep the meeting productive and aligned with their expectations?  \n- Grounded in: \u201cRun quarterly business reviews with executive stakeholders\u201d  \n- Strong answer includes: preparation tactics (customized KPI deck, executive summary), techniques for handling objections, ways to demonstrate ROI, and a follow\u2011up plan.  \n- Weak answer sounds like: \u201cI would just go ahead with the agenda anyway\u201d.\n\n**6.** How would you gather and present evidence to product teams when acting as the voice of the customer, rather than relying on anecdote?  \n- Grounded in: \u201cAct as the voice of the customer to product, with evidence rather than anecdote\u201d  \n- Strong answer includes: sources of evidence (usage logs, NPS trends, support tickets), methods of analysis (statistical summaries, case studies), how findings are packaged (dashboards, written briefs), and an example of influencing product decisions.  \n- Weak answer sounds like: \u201cI just tell the product team what the customer said\u201d."
+ },
+ {
+  "parsed": 6,
+  "cited": 0,
+  "verified": 0,
+  "precision": null,
+  "grounded_rate": 0.0,
+  "requirements": 8,
+  "requirements_covered": 0,
+  "coverage": 0.0,
+  "generic_questions": 0,
+  "parse_failed": false,
+  "rows": [
+   {
+    "question": "How have you consistently driven adoption and renewal for a portfolio of enterprise accounts?",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "Walk me through a quarterly business review you led with C\u2011level stakeholders. What preparation did you do and what was the impact?",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "Describe a time you identified an expansion opportunity within an existing account and partnered with sales to close it.",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "Give an example of how you turned customer feedback into a product improvement, using evidence rather than anecdote.",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "How do you ensure the accuracy of your renewal forecasts, and what tools or data sources do you rely on?",
+    "cite": "",
+    "verified": false
+   },
+   {
+    "question": "Tell me about a situation where you had to pull and analyze usage data yourself to solve a customer problem. What was your process and the outcome?",
+    "cite": "",
+    "verified": false
+   }
+  ],
+  "posting": "12_customer_success",
+  "arm": "naive",
+  "raw": "**1. How have you consistently driven adoption and renewal for a portfolio of enterprise accounts?**  \n- **Grounded in:** \u201cDrive adoption and renewal across your accounts, and own the renewal forecast\u201d  \n- **Strong answer includes:**  \n  - A specific example of a book of accounts (size, ARR) and the adoption metrics they improved (e.g., usage frequency, feature activation).  \n  - The concrete steps taken (onboarding programs, health score monitoring, executive check\u2011ins, targeted training).  \n  - How they built and maintained a renewal forecast (methodology, cadence, data sources) and the accuracy of that forecast (e.g., 95\u202f% accuracy over 12\u202fmonths).  \n  - Measurable outcomes (renewal rate, churn reduction, expansion revenue).  \n- **Weak answer sounds like:** \u201cI always make sure customers are happy and I follow up with them regularly, so renewals usually happen.\u201d  \n\n---\n\n**2. Walk me through a quarterly business review you led with C\u2011level stakeholders. What preparation did you do and what was the impact?**  \n- **Grounded in:** \u201cRun quarterly business reviews with executive stakeholders\u201d  \n- **Strong answer includes:**  \n  - A clear pre\u2011review process: gathering usage data, health scores, ROI calculations, and aligning with the customer\u2019s strategic goals.  \n  - Tailoring the deck to executive concerns (cost savings, risk mitigation, roadmap alignment).  \n  - Specific facilitation techniques (storytelling, data\u2011driven insights, action\u2011item tracking).  \n  - Follow\u2011up actions and tangible results (e.g., upsell secured, roadmap adjustments, improved NPS).  \n- **Weak answer sounds like:** \u201cI just put together a PowerPoint and talk about how the product works.\u201d  \n\n---\n\n**3. Describe a time you identified an expansion opportunity within an existing account and partnered with sales to close it.**  \n- **Grounded in:** \u201cIdentify expansion opportunities and partner with sales to close them\u201d  \n- **Strong answer includes:**  \n  - How they uncovered the opportunity (usage analytics, business need discovery, stakeholder interviews).  \n  - The collaboration model with sales (joint account plan, shared KPIs, co\u2011selling motions).  \n  - The sales cycle steps they influenced (solution design, proof of concept, negotiation).  \n  - The outcome (size of expansion, timeline, impact on overall account health).  \n- **Weak answer sounds like:** \u201cWhen a customer asked for more features, I told sales and they sold it.\u201d  \n\n---\n\n**4. Give an example of how you turned customer feedback into a product improvement, using evidence rather than anecdote.**  \n- **Grounded in:** \u201cAct as the voice of the customer to product, with evidence rather than anecdote\u201d  \n- **Strong answer includes:**  \n  - Collection of quantitative data (usage logs, survey scores, support ticket trends) to substantiate the pain point.  \n  - Presentation of a structured business case to the product team (impact, frequency, revenue risk).  \n  - Follow\u2011through: participation in prioritization, beta testing, and communication back to the customer.  \n  - Resulting product change and its effect on the customer base (e.g., reduced churn, higher adoption).  \n- **Weak answer sounds like:** \u201cA customer told me they didn\u2019t like a feature, so I told product.\u201d  \n\n---\n\n**5. How do you ensure the accuracy of your renewal forecasts, and what tools or data sources do you rely on?**  \n- **Grounded in:** \u201cExperience managing renewals and forecasting accurately\u201d  \n- **Strong answer includes:**  \n  - A defined forecasting methodology (e.g., weighted pipeline, health score weighting, historical churn rates).  \n  - Specific data sources used (usage reports, CSAT/NPS, contract terms, payment history).  \n  - Tools leveraged (CRM, BI dashboards, custom usage queries).  \n  - A track record of forecast variance (e.g., \u00b15\u202f% over the past year) and corrective actions taken when variance widened.  \n- **Weak answer sounds like:** \u201cI just look at the contract end dates and guess.\u201d  \n\n---\n\n**6. Tell me about a situation where you had to pull and analyze usage data yourself to solve a customer problem. What was your process and the outcome?**  \n- **Grounded in:** \u201cComfort with data; you should be able to pull usage reports yourself\u201d  \n- **Strong answer includes:**  \n  - The specific data platform or reporting tool used (SQL, Looker, Tableau, internal analytics).  \n  - The steps taken to extract, clean, and interpret the data (filters, cohort analysis, trend identification).  \n  - How the analysis informed a recommendation or remediation (e.g., training, feature adoption plan).  \n  - Quantifiable impact (reduced support tickets, increased usage, prevented churn).  \n- **Weak answer sounds like:** \u201cI ask the engineering team for the numbers and then tell the customer what to do.\u201d"
+ }
+]

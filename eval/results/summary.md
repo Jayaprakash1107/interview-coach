@@ -1,14 +1,14 @@
 # Groundwork — grounding evaluation
 
-Run 2026-11-15 01:16 UTC · model `openai/gpt-oss-120b` · 12 postings
+Run 2026-11-30 05:08 UTC · model `openai/gpt-oss-120b` · 12 postings
 
 ## Headline
 
 | Metric | Grounded | Naive |
 |---|---|---|
-| Questions carrying a verified citation | 89% | 71% |
-| Offered citations that were real | 97% | 71% |
-| Posting requirements covered | 57% | 48% |
+| Questions carrying a verified citation | 96% | 85% |
+| Offered citations that were real | 96% | 85% |
+| Posting requirements covered | 59% | 60% |
 | Generic questions per posting | 0.00 | 0.00 |
 | Responses the parser could not read | 0 | 0 |
 | Questions produced | 6.0 | 6.0 |
@@ -17,18 +17,18 @@ Run 2026-11-15 01:16 UTC · model `openai/gpt-oss-120b` · 12 postings
 
 | Posting | Grounded grounded | Naive grounded |
 |---|---|---|
-| 01_data_analyst | 4/6 | 4/6 |
+| 01_data_analyst | 6/6 | 5/6 |
 | 02_ml_engineer | 6/6 | 5/6 |
-| 03_backend_engineer | 6/6 | 5/6 |
-| 04_product_manager | 0/6 | 5/6 |
+| 03_backend_engineer | 5/6 | 4/6 |
+| 04_product_manager | 6/6 | 6/6 |
 | 05_ux_designer | 6/6 | 6/6 |
 | 06_devops_sre | 6/6 | 6/6 |
 | 07_data_engineer | 6/6 | 6/6 |
-| 08_marketing_analyst | 6/6 | 4/6 |
-| 09_qa_engineer | 6/6 | 3/6 |
-| 10_technical_writer | 6/6 | 1/6 |
-| 11_research_scientist | 6/6 | 5/6 |
-| 12_customer_success | 6/6 | 1/6 |
+| 08_marketing_analyst | 5/6 | 1/6 |
+| 09_qa_engineer | 6/6 | 5/6 |
+| 10_technical_writer | 6/6 | 6/6 |
+| 11_research_scientist | 5/6 | 5/6 |
+| 12_customer_success | 6/6 | 6/6 |
 
 ## How to read this
 
