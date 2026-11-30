@@ -65,9 +65,10 @@ h1{font-family:var(--display);font-weight:600;font-size:3rem;line-height:1.08;
 /* keyboard users should be able to see where they are */
 a:focus-visible,.btn:focus-visible{outline:2px solid var(--verified);
   outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);
-  padding:.6rem 1rem;z-index:10;text-decoration:none;border-radius:0 0 4px 0}
-.skip:focus{left:0}
+.skip{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);
+  white-space:nowrap;background:var(--ink);color:var(--paper);padding:.6rem 1rem;
+  z-index:10;text-decoration:none;border-radius:0 0 4px 0}
+.skip:focus{position:static;width:auto;height:auto;clip:auto;display:inline-block}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* section frame */
@@ -102,7 +103,7 @@ p{max-width:68ch;margin:0 0 1rem}
 .btn:hover{opacity:.85}
 
 /* project grid */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,340px));
   gap:1.1rem;align-items:start}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:7px;
   padding:1.2rem 1.3rem 1.3rem;display:flex;flex-direction:column}
@@ -158,8 +159,8 @@ footer{padding:2.8rem 0 4rem;border-top:1px solid var(--rule);font-size:.86rem;
   </div>
   <div class="links">
     <a href="https://github.com/Jayaprakash1107">GitHub</a>
-    <a href="LINKEDIN_URL">LinkedIn</a>
-    <a href="mailto:EMAIL_ADDRESS">Email</a>
+    <a href="https://www.linkedin.com/in/jayaprakash-karthikeyan-0352a117b/">LinkedIn</a>
+    <a href="mailto:write.jayaprakash@gmail.com">Email</a>
   </div>
 </div>
 </header>
@@ -197,7 +198,7 @@ footer{padding:2.8rem 0 4rem;border-top:1px solid var(--rule);font-size:.86rem;
 
       <div class="btns">
         <a class="btn p" href="groundwork.html">Read the case study</a>
-        <a class="btn s" href="APP_URL">Open the live app</a>
+        <a class="btn s" href="https://interview-coach-tpncgagzehaadlfljw2dfj.streamlit.app/">Open the live app</a>
         <a class="btn s" href="https://github.com/Jayaprakash1107/interview-coach">Code</a>
       </div>
     </div>
@@ -210,11 +211,6 @@ footer{padding:2.8rem 0 4rem;border-top:1px solid var(--rule);font-size:.86rem;
 <div class="wrap">
   <div class="eyebrow">ALSO BUILT</div>
   <h2>Other projects</h2>
-
-  <div class="todo">
-    <strong>Fill these in:</strong> complete the contribution line on AutoList AI, then
-    replace or delete the two placeholder cards. The grid reflows on its own.
-  </div>
 
   <div class="grid">
     <div class="card">
@@ -229,22 +225,6 @@ footer{padding:2.8rem 0 4rem;border-top:1px solid var(--rule);font-size:.86rem;
         <span class="chip">React</span><span class="chip">OpenAI</span>
         <span class="chip">Gemini</span></div>
       <a class="go" href="https://github.com/rkutyna/n8n-product_listing_generator">View on GitHub →</a>
-    </div>
-
-    <div class="card empty">
-      <h3>Project name</h3>
-      <p>One or two sentences: what problem it solved, and what was interesting about
-      how you solved it.</p>
-      <div class="stack"><span class="chip">tech</span><span class="chip">tech</span></div>
-      <a class="go" href="#">View on GitHub →</a>
-    </div>
-
-    <div class="card empty">
-      <h3>Project name</h3>
-      <p>One or two sentences: what problem it solved, and what was interesting about
-      how you solved it.</p>
-      <div class="stack"><span class="chip">tech</span><span class="chip">tech</span></div>
-      <a class="go" href="#">View on GitHub →</a>
     </div>
   </div>
 </div>
@@ -317,17 +297,8 @@ footer{padding:2.8rem 0 4rem;border-top:1px solid var(--rule);font-size:.86rem;
       <p>Around three and a half years building production LLM compliance pipelines,
       retrieval-augmented systems and NLP models.</p>
     </div>
-    <div class="item">
-      <h3>B.E. Mechanical Engineering</h3>
-      <div class="when">BENGALURU, INDIA</div>
-      <p>Where the engineering habits started, before the field changed under me.</p>
-    </div>
   </div>
 
-  <div class="todo">
-    Check the dates and the employer description above — I wrote these from what you've
-    told me, and you should correct anything that is off before this goes public.
-  </div>
 </div>
 </section>
 
@@ -340,12 +311,8 @@ footer{padding:2.8rem 0 4rem;border-top:1px solid var(--rule);font-size:.86rem;
   <strong>January 2027</strong>, and I'm happy to talk about anything on this page.</p>
   <div class="links" style="margin-top:1.2rem">
     <a href="https://github.com/Jayaprakash1107">GitHub</a>
-    <a href="LINKEDIN_URL">LinkedIn</a>
-    <a href="mailto:EMAIL_ADDRESS">Email</a>
-  </div>
-  <div class="todo">
-    Replace <code>LINKEDIN_URL</code> and <code>EMAIL_ADDRESS</code> — each appears twice,
-    in the header and here. Check the availability date too.
+    <a href="https://www.linkedin.com/in/jayaprakash-karthikeyan-0352a117b/">LinkedIn</a>
+    <a href="mailto:write.jayaprakash@gmail.com">Email</a>
   </div>
 </div>
 </section>

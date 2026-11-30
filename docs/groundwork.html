@@ -108,6 +108,9 @@ tr:last-child td{border-bottom:0}
 .video{position:relative;padding-bottom:56.25%;height:0;background:var(--paper-deep);
   border:1px solid var(--rule);border-radius:6px;overflow:hidden}
 .video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+.video.pending{display:flex;align-items:center;justify-content:center;padding-bottom:0;
+  height:auto;aspect-ratio:16/9}
+.video.pending span{font-size:.95rem;color:var(--ink-faint)}
 
 /* ---- sources ---- */
 ol.src{font-size:.87rem;max-width:72ch;padding-left:1.3rem}
@@ -145,15 +148,9 @@ footer{padding:2.5rem 0 4rem;font-size:.85rem;color:var(--ink-faint)}
   you see it.</p>
 
   <div class="cta">
-    <a class="btn p" href="APP_URL">Open the live app</a>
+    <a class="btn p" href="https://interview-coach-tpncgagzehaadlfljw2dfj.streamlit.app/">Open the live app</a>
     <a class="btn s" href="https://github.com/Jayaprakash1107/interview-coach">View the code</a>
     <a class="btn s" href="#demo">Watch the 3-minute demo</a>
-  </div>
-
-  <div class="todo">
-    <strong>Before publishing:</strong> replace <code>APP_URL</code> above with your
-    Streamlit Cloud link, and <code>VIDEO_ID</code> in the demo section with your
-    YouTube video ID. Both appear only once.
   </div>
 
   <p class="prog">JAYAPRAKASH KARTHIKEYAN · M.S. INFORMATION TECHNOLOGY, GENERATIVE AI
@@ -374,10 +371,9 @@ footer{padding:2.5rem 0 4rem;font-size:.85rem;color:var(--ink-faint)}
 <div class="wrap">
   <div class="num">06</div>
   <h2>See it in action</h2>
-  <div class="video">
-    <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Groundwork demo"
-      allow="accelerometer; clipboard-write; encrypted-media; picture-in-picture"
-      allowfullscreen></iframe>
+  <!-- Swap VIDEO_ID for the YouTube id, then delete the .pending div below. -->
+  <div class="video pending">
+    <span>Demo video being uploaded</span>
   </div>
   <p class="small" style="margin-top:.8rem">Three minutes: generating questions from a
   real posting, the verification layer, and the coverage map.</p>
